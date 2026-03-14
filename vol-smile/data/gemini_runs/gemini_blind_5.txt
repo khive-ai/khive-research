@@ -1,0 +1,179 @@
+YOLO mode is enabled. All tool calls will be automatically approved.
+YOLO mode is enabled. All tool calls will be automatically approved.
+[
+  {
+    "id": "q01",
+    "probability": 0.12,
+    "reasoning": "Defeated presidential candidates historically face significant headwinds securing their party's nomination in subsequent cycles, and an open primary field in 2028 would feature many competitive challengers."
+  },
+  {
+    "id": "q02",
+    "probability": 0.15,
+    "reasoning": "Based on actuarial tables for males in their late 70s and the historically low base rate of presidents not completing their terms, early departure is possible but unlikely."
+  },
+  {
+    "id": "q03",
+    "probability": 0.18,
+    "reasoning": "Newsom is a prominent Democratic governor with a national profile, positioning him well for an open 2028 primary, though the field is expected to be highly crowded."
+  },
+  {
+    "id": "q04",
+    "probability": 0.25,
+    "reasoning": "Incumbent senators typically hold a strong advantage in primaries, but Paxton has significant base support and statewide name recognition, making a potential primary challenge competitive."
+  },
+  {
+    "id": "q05",
+    "probability": 0.65,
+    "reasoning": "Historically, the party out of the White House gains seats in midterm elections. Given standard political cycles, Democrats have a strong statistical probability of taking the House."
+  },
+  {
+    "id": "q06",
+    "probability": 0.10,
+    "reasoning": "While geopolitical tensions remain high, most military and intelligence analysts assess that the immense logistics and economic costs of a full-scale invasion act as a strong short-term deterrent."
+  },
+  {
+    "id": "q07",
+    "probability": 0.03,
+    "reasoning": "An extremely short timeline. Entrenched authoritarian regimes with robust internal security apparatuses typically have high short-term survivability."
+  },
+  {
+    "id": "q08",
+    "probability": 0.08,
+    "reasoning": "A longer timeline than April 2026 allows for more volatility, but the baseline stability of the regime's control mechanisms remains a significant stabilizing factor."
+  },
+  {
+    "id": "q09",
+    "probability": 0.01,
+    "reasoning": "Direct ground intervention is a massive escalation contrary to current U.S. strategic postures, which strongly favor deterrence and proxy containment."
+  },
+  {
+    "id": "q10",
+    "probability": 0.20,
+    "reasoning": "Escalation in the region is ongoing, but launching a specifically 'major new ground offensive' within a highly constrained two-week window is logistically specific."
+  },
+  {
+    "id": "q11",
+    "probability": 0.02,
+    "reasoning": "Reaching $200 per barrel within two weeks would require a catastrophic, unprecedented global supply shock."
+  },
+  {
+    "id": "q12",
+    "probability": 0.10,
+    "reasoning": "Direct stimulus checks funded specifically by tariffs face immense legislative, economic, and structural hurdles in Congress."
+  },
+  {
+    "id": "q13",
+    "probability": 0.25,
+    "reasoning": "A single quarter exceeding 5% annualized growth occasionally occurs over a multi-year span due to base effects, post-slump rebounds, or major fiscal expansions."
+  },
+  {
+    "id": "q14",
+    "probability": 0.08,
+    "reasoning": "A sudden spike to $100 within a very short timeframe requires a severe geopolitical or supply-side shock, which has a low baseline probability in a two-week window."
+  },
+  {
+    "id": "q15",
+    "probability": 0.55,
+    "reasoning": "Central banks frequently pause at individual meetings to assess macroeconomic data, making a 'hold' at any single meeting a very common outcome."
+  },
+  {
+    "id": "q16",
+    "probability": 0.25,
+    "reasoning": "Cryptocurrency is highly volatile; while reaching this price is possible in a sustained bull market, $150k requires immense and rapid capital inflow."
+  },
+  {
+    "id": "q17",
+    "probability": 0.35,
+    "reasoning": "A token launch has been rumored for years, but complex regulatory scrutiny regarding unregistered securities often delays such rollouts."
+  },
+  {
+    "id": "q18",
+    "probability": 0.40,
+    "reasoning": "$100,000 is a significant psychological and technical level that is structurally plausible within a standard post-halving crypto cycle timeframe."
+  },
+  {
+    "id": "q19",
+    "probability": 0.55,
+    "reasoning": "Depending on recent price action, stabilizing above a trimmed mean of $75,000 by late Q1 2026 aligns with moderate institutional adoption trends."
+  },
+  {
+    "id": "q20",
+    "probability": 0.75,
+    "reasoning": "Bitcoin historically experiences frequent 20-30% drawdowns, making a dip below $60k highly likely over a multi-month window regardless of macro trends."
+  },
+  {
+    "id": "q21",
+    "probability": 0.02,
+    "reasoning": "Rebuilding NBA franchises generally require several years of development, making a leap to the Conference Finals by 2026 highly improbable."
+  },
+  {
+    "id": "q22",
+    "probability": 0.06,
+    "reasoning": "Victor Wembanyama's progression is rapid, but deep playoff runs and championships typically require more veteran roster maturity and chemistry."
+  },
+  {
+    "id": "q23",
+    "probability": 0.04,
+    "reasoning": "Aberg is an elite golfer, but the variance in major PGA tournament fields inherently keeps individual win probabilities in the low single digits."
+  },
+  {
+    "id": "q24",
+    "probability": 0.22,
+    "reasoning": "The Thunder possess a strong, young, and deep roster with elite talent, positioning them as top-tier contenders in the Western Conference."
+  },
+  {
+    "id": "q25",
+    "probability": 0.18,
+    "reasoning": "He is a consistent top-tier performer, though MVP races are highly competitive and depend heavily on team seeding, injuries, and narrative."
+  },
+  {
+    "id": "q26",
+    "probability": 0.45,
+    "reasoning": "SpaceX maintains a high iterative testing cadence, but meeting an exact launch sequence number by a precise near-term date carries schedule risk."
+  },
+  {
+    "id": "q27",
+    "probability": 0.01,
+    "reasoning": "Extraordinary claims require extraordinary evidence; institutional momentum for 'disclosure' remains slow and heavily grounded in prosaic explanations."
+  },
+  {
+    "id": "q28",
+    "probability": 0.30,
+    "reasoning": "There is intense competition among top AI labs; Google's vast compute resources and talent give them a strong probability of holding the top spot."
+  },
+  {
+    "id": "q29",
+    "probability": 0.30,
+    "reasoning": "Anthropic consistently produces frontier models and prioritizes alignment and reasoning, allowing them to frequently top competitive benchmarks."
+  },
+  {
+    "id": "q30",
+    "probability": 0.50,
+    "reasoning": "Scaling launch cadence is a primary goal for SpaceX, and achieving roughly one launch every two days aligns with their stated expansion targets."
+  },
+  {
+    "id": "q31",
+    "probability": 0.08,
+    "reasoning": "March average highs in Los Angeles are typically in the low 70s; an 88F day represents a significant and relatively rare early-season heat anomaly."
+  },
+  {
+    "id": "q32",
+    "probability": 0.06,
+    "reasoning": "Predicting a precise 2-degree temperature band on a specific day carries high statistical variance, even if it falls near the historical average."
+  },
+  {
+    "id": "q33",
+    "probability": 0.40,
+    "reasoning": "A re-acceleration of inflation is a tangible macroeconomic risk depending on fluctuating energy prices, trade policy, and fiscal deficits."
+  },
+  {
+    "id": "q34",
+    "probability": 0.07,
+    "reasoning": "While 80F is close to late-March averages in San Antonio, forecasting a precise two-degree band for a specific date has low baseline probability."
+  },
+  {
+    "id": "q35",
+    "probability": 0.35,
+    "reasoning": "March weather in NYC is highly variable, and days with high temperatures staying below 45F are common during late-winter cold fronts."
+  }
+]

@@ -1,0 +1,179 @@
+YOLO mode is enabled. All tool calls will be automatically approved.
+YOLO mode is enabled. All tool calls will be automatically approved.
+[
+  {
+    "id": "q01",
+    "probability": 0.06,
+    "reasoning": "Polymarket currently prices Kamala Harris 2028 Democratic nomination at approximately 5.5%."
+  },
+  {
+    "id": "q02",
+    "probability": 0.14,
+    "reasoning": "Kalshi prediction markets price Donald Trump leaving office before 2027 at approximately 13.5%."
+  },
+  {
+    "id": "q03",
+    "probability": 0.27,
+    "reasoning": "Kalshi and Polymarket average prices Gavin Newsom at approximately 26-27% for the 2028 nomination."
+  },
+  {
+    "id": "q04",
+    "probability": 0.41,
+    "reasoning": "Kalshi prices Ken Paxton at 40.5% for the Texas Senate nomination."
+  },
+  {
+    "id": "q05",
+    "probability": 0.85,
+    "reasoning": "Kalshi prices Democrats winning the House in 2026 at 84.5%."
+  },
+  {
+    "id": "q06",
+    "probability": 0.09,
+    "reasoning": "Polymarket prices China invading Taiwan by the end of 2026 at 9.25%."
+  },
+  {
+    "id": "q07",
+    "probability": 0.14,
+    "reasoning": "Polymarket prices the Iranian regime falling by April 30, 2026, at 13.5%."
+  },
+  {
+    "id": "q08",
+    "probability": 0.35,
+    "reasoning": "Polymarket prices the Iranian regime falling before 2027 at 34.5%."
+  },
+  {
+    "id": "q09",
+    "probability": 0.35,
+    "reasoning": "Polymarket prices US forces entering Iran by March 31 at 34.5%."
+  },
+  {
+    "id": "q10",
+    "probability": 0.69,
+    "reasoning": "Polymarket prices Israel launching a major ground offensive in Lebanon by March 31 at 68.5%."
+  },
+  {
+    "id": "q11",
+    "probability": 0.03,
+    "reasoning": "Polymarket prices crude oil hitting $200 by the end of March 2026 at 3.4%."
+  },
+  {
+    "id": "q12",
+    "probability": 0.17,
+    "reasoning": "Kalshi prices Americans receiving tariff stimulus checks at 16.5%."
+  },
+  {
+    "id": "q13",
+    "probability": 0.58,
+    "reasoning": "Kalshi prices quarterly US GDP exceeding 5% by Q4 2028 at 57.5%."
+  },
+  {
+    "id": "q14",
+    "probability": 0.88,
+    "reasoning": "Polymarket prices crude oil hitting $100 by the end of March 2026 at 87.6%."
+  },
+  {
+    "id": "q15",
+    "probability": 0.93,
+    "reasoning": "Kalshi prices the Fed holding rates (hike 0bps) at the April 2026 meeting at 92.5%."
+  },
+  {
+    "id": "q16",
+    "probability": 0.04,
+    "reasoning": "Kalshi prices Bitcoin hitting $150k by May 31, 2026, at 3.5%."
+  },
+  {
+    "id": "q17",
+    "probability": 0.12,
+    "reasoning": "Polymarket prices a MetaMask token launch by June 30, 2026, at 11.5%."
+  },
+  {
+    "id": "q18",
+    "probability": 0.22,
+    "reasoning": "Kalshi prices Bitcoin above $100k by July 1, 2026, at 21.5%."
+  },
+  {
+    "id": "q19",
+    "probability": 0.56,
+    "reasoning": "Kalshi prices BTC trimmed mean above $75k by the end of March 2026 at 55.5%."
+  },
+  {
+    "id": "q20",
+    "probability": 0.74,
+    "reasoning": "Kalshi prices Bitcoin below $60k before Jan 1, 2027, at 74%."
+  },
+  {
+    "id": "q21",
+    "probability": 0.03,
+    "reasoning": "Polymarket prices the Toronto Raptors winning the Eastern Conference at 3.15%."
+  },
+  {
+    "id": "q22",
+    "probability": 0.15,
+    "reasoning": "Kalshi prices the San Antonio Spurs winning the NBA Finals at 15%."
+  },
+  {
+    "id": "q23",
+    "probability": 0.39,
+    "reasoning": "Kalshi prices Ludvig Aberg winning THE PLAYERS Championship at 38.5%."
+  },
+  {
+    "id": "q24",
+    "probability": 0.51,
+    "reasoning": "Kalshi prices the OKC Thunder winning the Western Conference at 50.5%."
+  },
+  {
+    "id": "q25",
+    "probability": 0.90,
+    "reasoning": "Kalshi prices Shai Gilgeous-Alexander winning the NBA MVP at 89.5%."
+  },
+  {
+    "id": "q26",
+    "probability": 0.03,
+    "reasoning": "Kalshi prices SpaceX Starship 12th launch by March 31 at 2.5%."
+  },
+  {
+    "id": "q27",
+    "probability": 0.18,
+    "reasoning": "Kalshi prices the US confirming aliens before 2027 at 17.5%."
+  },
+  {
+    "id": "q28",
+    "probability": 0.28,
+    "reasoning": "Kalshi prices Google having the best AI model in Dec 2026 at 27.5%."
+  },
+  {
+    "id": "q29",
+    "probability": 0.42,
+    "reasoning": "Kalshi prices Anthropic having the best AI model in Dec 2026 at 41.5%."
+  },
+  {
+    "id": "q30",
+    "probability": 0.72,
+    "reasoning": "Kalshi prices SpaceX having 14 launches in March at 72%."
+  },
+  {
+    "id": "q31",
+    "probability": 0.01,
+    "reasoning": "Kalshi prices LA high temp >88F on March 13 at 1%."
+  },
+  {
+    "id": "q32",
+    "probability": 0.18,
+    "reasoning": "Kalshi prices NYC high temp 45-46F on March 13 at 17.5%."
+  },
+  {
+    "id": "q33",
+    "probability": 0.37,
+    "reasoning": "Kalshi prices annual CPI exceeding 3.5% at 37%."
+  },
+  {
+    "id": "q34",
+    "probability": 0.68,
+    "reasoning": "Kalshi prices San Antonio high temp 80-81F on March 13 at 68%."
+  },
+  {
+    "id": "q35",
+    "probability": 0.82,
+    "reasoning": "Kalshi prices NYC high temp <45F on March 13 at 82%."
+  }
+]

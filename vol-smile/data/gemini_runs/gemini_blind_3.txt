@@ -1,0 +1,103 @@
+YOLO mode is enabled. All tool calls will be automatically approved.
+YOLO mode is enabled. All tool calls will be automatically approved.
+Attempt 1 failed: You have exhausted your capacity on this model. Your quota will reset after 1s.. Retrying after 5085ms...
+[
+  {
+    "id": "q01",
+    "probability": 0.15,
+    "reasoning": "Former VP status provides strong name recognition, but open primaries historically invite strong challenges from emerging party leaders."
+  },
+  {
+    "id": "q02",
+    "probability": 0.10,
+    "reasoning": "Historical precedent shows sitting presidents rarely leave office prematurely, though advanced age and highly polarized political environments introduce marginal risks."
+  },
+  {
+    "id": "q03",
+    "probability": 0.20,
+    "reasoning": "High-profile governor with an active national presence and clear political ambition, positioning him as a top-tier contender."
+  },
+  {
+    "id": "q04",
+    "probability": 0.35,
+    "reasoning": "Incumbent challenges in primaries are difficult, but strong populist backing provides a credible, albeit challenging, path to the nomination."
+  },
+  {
+    "id": "q05",
+    "probability": 0.55,
+    "reasoning": "The party not holding the presidency historically benefits during midterm elections, providing a structural advantage for taking the House."
+  },
+  {
+    "id": "q06",
+    "probability": 0.05,
+    "reasoning": "A full-scale amphibious invasion carries massive economic and military risks, making near-term execution highly unlikely."
+  },
+  {
+    "id": "q07",
+    "probability": 0.02,
+    "reasoning": "Regime collapse within a few weeks is exceptionally rare without a precipitating catastrophic event, despite ongoing internal pressures."
+  },
+  {
+    "id": "q08",
+    "probability": 0.08,
+    "reasoning": "Over a longer horizon, entrenched regimes remain resilient, though economic and social pressures marginally increase instability risks."
+  },
+  {
+    "id": "q09",
+    "probability": 0.01,
+    "reasoning": "Direct military entry into Iran would require a massive shift in U.S. foreign policy, which currently favors deterrence over direct ground conflict."
+  },
+  {
+    "id": "q10",
+    "probability": 0.35,
+    "reasoning": "Ongoing border skirmishes elevate the risk, but the strategic costs of a full ground war serve as a significant deterrent."
+  },
+  {
+    "id": "q11",
+    "probability": 0.01,
+    "reasoning": "Reaching $200 requires an unprecedented global supply shock within a very narrow timeframe, which is highly improbable."
+  },
+  {
+    "id": "q12",
+    "probability": 0.05,
+    "reasoning": "Such a policy would require massive legislative consensus and structural changes to tariff revenue distribution, facing steep political hurdles."
+  },
+  {
+    "id": "q13",
+    "probability": 0.20,
+    "reasoning": "Quarterly growth exceeding 5% is rare outside of immediate post-recession rebounds, though isolated spikes remain possible."
+  },
+  {
+    "id": "q14",
+    "probability": 0.15,
+    "reasoning": "Geopolitical tensions and OPEC+ output decisions make $100 feasible, but it requires significant disruption to current market equilibrium."
+  },
+  {
+    "id": "q15",
+    "probability": 0.45,
+    "reasoning": "Central banks frequently pause to assess lagging economic indicators, making a hold a strong possibility depending on current data trends."
+  },
+  {
+    "id": "q16",
+    "probability": 0.25,
+    "reasoning": "$150,000 represents a massive market cap expansion; while possible in peak bull cycles, the short timeframe makes it less likely."
+  },
+  {
+    "id": "q17",
+    "probability": 0.30,
+    "reasoning": "Regulatory scrutiny surrounding token launches remains high, delaying potential airdrops despite long-standing community rumors."
+  },
+  {
+    "id": "q18",
+    "probability": 0.45,
+    "reasoning": "Crossing $100,000 is a major psychological barrier, achievable given institutional adoption trends but subject to standard market volatility."
+  },
+  {
+    "id": "q19",
+    "probability": 0.60,
+    "reasoning": "Current momentum and historical trading patterns put $75,000 well within range of normal market fluctuations."
+  },
+  {
+    "id": "q20",
+    "probability": 0.75,
+    "reasoning": "High historical volatility ensures that significant drawdowns remain a highly probable feature of cryptocurrency markets over a multi-month

@@ -1,0 +1,179 @@
+YOLO mode is enabled. All tool calls will be automatically approved.
+YOLO mode is enabled. All tool calls will be automatically approved.
+[
+  {
+    "id": "q01",
+    "probability": 0.06,
+    "reasoning": "Prediction market data currently gives Kamala Harris approximately a 5.5% to 6% chance of securing the 2028 Democratic nomination."
+  },
+  {
+    "id": "q02",
+    "probability": 0.14,
+    "reasoning": "Current market estimates imply a 13.5% to 14% chance that Donald Trump leaves office before the end of his term in 2027."
+  },
+  {
+    "id": "q03",
+    "probability": 0.24,
+    "reasoning": "Prediction markets currently price Gavin Newsom's chances of winning the 2028 Democratic nomination at approximately 24.5%."
+  },
+  {
+    "id": "q04",
+    "probability": 0.41,
+    "reasoning": "Market odds currently place Ken Paxton's likelihood of winning the Republican nomination for the U.S. Senate in Texas at about 40.5%."
+  },
+  {
+    "id": "q05",
+    "probability": 0.85,
+    "reasoning": "Current market consensus strongly favors Democrats winning control of the U.S. House in the 2026 midterms, pricing the probability at 84.5%."
+  },
+  {
+    "id": "q06",
+    "probability": 0.09,
+    "reasoning": "Prediction markets currently assign a roughly 9.3% probability to a Chinese invasion of Taiwan before the end of 2026."
+  },
+  {
+    "id": "q07",
+    "probability": 0.14,
+    "reasoning": "Market odds imply an approximate 13.5% chance that the Iranian regime falls by April 30, 2026."
+  },
+  {
+    "id": "q08",
+    "probability": 0.35,
+    "reasoning": "Prediction markets currently estimate the likelihood of the Iranian regime falling before 2027 at 34.5%."
+  },
+  {
+    "id": "q09",
+    "probability": 0.35,
+    "reasoning": "Current market data prices the probability of U.S. forces entering Iran by March 31, 2026, at approximately 34.5%."
+  },
+  {
+    "id": "q10",
+    "probability": 0.69,
+    "reasoning": "Prediction markets assign a 68.5% chance that Israel launches a major ground offensive in Lebanon by the end of March 2026."
+  },
+  {
+    "id": "q11",
+    "probability": 0.03,
+    "reasoning": "Current odds imply only a 3.4% chance of crude oil hitting $200 per barrel by the end of March 2026."
+  },
+  {
+    "id": "q12",
+    "probability": 0.17,
+    "reasoning": "Market estimates currently place the probability of Americans receiving tariff stimulus checks of at least $1,000 at 16.5%."
+  },
+  {
+    "id": "q13",
+    "probability": 0.58,
+    "reasoning": "Prediction markets suggest a 57.5% likelihood that quarterly U.S. GDP will exceed 5% in any quarter from Q1 2025 to Q4 2028."
+  },
+  {
+    "id": "q14",
+    "probability": 0.88,
+    "reasoning": "Markets assign an 87.6% chance that crude oil prices will hit $100 per barrel by the end of March 2026."
+  },
+  {
+    "id": "q15",
+    "probability": 0.93,
+    "reasoning": "Market consensus strongly favors the Federal Reserve holding rates unchanged at the April 2026 meeting, pricing the likelihood at 92.5%."
+  },
+  {
+    "id": "q16",
+    "probability": 0.04,
+    "reasoning": "Current market estimates give Bitcoin roughly a 3.5% chance of hitting $150,000 by May 31, 2026."
+  },
+  {
+    "id": "q17",
+    "probability": 0.12,
+    "reasoning": "Prediction markets price the chance of MetaMask launching its own token by June 30, 2026, at 11.5%."
+  },
+  {
+    "id": "q18",
+    "probability": 0.22,
+    "reasoning": "Current odds assign a 21.5% probability that Bitcoin will be above $100,000 by July 1, 2026."
+  },
+  {
+    "id": "q19",
+    "probability": 0.56,
+    "reasoning": "Market data estimates a 55.5% chance that the BTC trimmed mean price will be above $75,000 by the end of March 2026."
+  },
+  {
+    "id": "q20",
+    "probability": 0.74,
+    "reasoning": "Prediction markets imply a 74% likelihood that Bitcoin will drop below $60,000 at some point before January 1, 2027."
+  },
+  {
+    "id": "q21",
+    "probability": 0.03,
+    "reasoning": "Current markets give the Toronto Raptors approximately a 3.2% chance of winning the 2026 NBA Eastern Conference Finals."
+  },
+  {
+    "id": "q22",
+    "probability": 0.15,
+    "reasoning": "Prediction odds estimate a 15% probability that the San Antonio Spurs will win the 2026 NBA Finals."
+  },
+  {
+    "id": "q23",
+    "probability": 0.39,
+    "reasoning": "Market estimates price Ludvig Aberg's chances of winning THE PLAYERS Championship at 38.5%."
+  },
+  {
+    "id": "q24",
+    "probability": 0.51,
+    "reasoning": "Current odds suggest a 50.5% chance that the Oklahoma City Thunder win the 2026 NBA Western Conference Championship."
+  },
+  {
+    "id": "q25",
+    "probability": 0.90,
+    "reasoning": "Market consensus strongly favors Shai Gilgeous-Alexander winning the 2025-26 NBA MVP award, giving him an 89.5% probability."
+  },
+  {
+    "id": "q26",
+    "probability": 0.03,
+    "reasoning": "Prediction markets estimate only a 2.5% chance that SpaceX will launch its 12th Starship by March 31, 2026."
+  },
+  {
+    "id": "q27",
+    "probability": 0.18,
+    "reasoning": "Current market odds place the probability of the U.S. government officially confirming alien existence before 2027 at 17.5%."
+  },
+  {
+    "id": "q28",
+    "probability": 0.28,
+    "reasoning": "Prediction markets imply a 27.5% likelihood that Google will hold the #1 spot on the Chatbot Arena at the end of 2026."
+  },
+  {
+    "id": "q29",
+    "probability": 0.42,
+    "reasoning": "Current odds estimate a 41.5% chance that Anthropic will hold the top spot on the AI Chatbot Arena at the end of 2026."
+  },
+  {
+    "id": "q30",
+    "probability": 0.72,
+    "reasoning": "Markets assign a 72% probability that SpaceX will complete at least 14 launches in March 2026."
+  },
+  {
+    "id": "q31",
+    "probability": 0.01,
+    "reasoning": "Prediction markets place a 1% probability on the high temperature in Los Angeles exceeding 88 degrees F on March 13, 2026."
+  },
+  {
+    "id": "q32",
+    "probability": 0.18,
+    "reasoning": "Current odds indicate a 17.5% chance that the high temperature in New York City falls between 45-46 degrees F on March 13, 2026."
+  },
+  {
+    "id": "q33",
+    "probability": 0.37,
+    "reasoning": "Market estimates suggest a 37% probability that annual CPI inflation will exceed 3.5% at some point during 2026."
+  },
+  {
+    "id": "q34",
+    "probability": 0.68,
+    "reasoning": "Prediction markets assign a 68% chance that the high temperature in San Antonio will hit 80-81 degrees F on March 13, 2026."
+  },
+  {
+    "id": "q35",
+    "probability": 0.82,
+    "reasoning": "Market consensus expects the high temperature in New York City to stay below 45 degrees F on March 13, 2026, pricing it at 82%."
+  }
+]

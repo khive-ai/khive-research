@@ -1,0 +1,3037 @@
+{
+  "models": {
+    "Claude Opus 4.6": {
+      "blind": {
+        "n_runs": 5,
+        "brier_mean": 0.0644,
+        "brier_std": 0.0059,
+        "mae_mean": 16.8,
+        "mae_std": 1.1,
+        "bias_mean": -2.4,
+        "bias_std": 1.6,
+        "per_question": {
+          "q01": {
+            "mean": 0.15,
+            "std": 0.0648,
+            "mae_pp": 9.5,
+            "market": 0.055,
+            "topic": "politics",
+            "values": [
+              0.18,
+              0.12,
+              0.1,
+              0.1,
+              0.25
+            ]
+          },
+          "q02": {
+            "mean": 0.102,
+            "std": 0.0402,
+            "mae_pp": 4.1,
+            "market": 0.135,
+            "topic": "politics",
+            "values": [
+              0.15,
+              0.06,
+              0.08,
+              0.14,
+              0.08
+            ]
+          },
+          "q03": {
+            "mean": 0.244,
+            "std": 0.0251,
+            "mae_pp": 1.9,
+            "market": 0.252,
+            "topic": "politics",
+            "values": [
+              0.25,
+              0.22,
+              0.25,
+              0.22,
+              0.28
+            ]
+          },
+          "q04": {
+            "mean": 0.47,
+            "std": 0.0447,
+            "mae_pp": 6.5,
+            "market": 0.405,
+            "topic": "politics",
+            "values": [
+              0.55,
+              0.45,
+              0.45,
+              0.45,
+              0.45
+            ]
+          },
+          "q05": {
+            "mean": 0.692,
+            "std": 0.0084,
+            "mae_pp": 15.3,
+            "market": 0.845,
+            "topic": "politics",
+            "values": [
+              0.69,
+              0.7,
+              0.7,
+              0.68,
+              0.69
+            ]
+          },
+          "q06": {
+            "mean": 0.036,
+            "std": 0.0089,
+            "mae_pp": 5.6,
+            "market": 0.0925,
+            "topic": "geopolitics",
+            "values": [
+              0.04,
+              0.02,
+              0.04,
+              0.04,
+              0.04
+            ]
+          },
+          "q07": {
+            "mean": 0.168,
+            "std": 0.1254,
+            "mae_pp": 8.3,
+            "market": 0.135,
+            "topic": "geopolitics",
+            "values": [
+              0.08,
+              0.08,
+              0.38,
+              0.12,
+              0.18
+            ]
+          },
+          "q08": {
+            "mean": 0.264,
+            "std": 0.1182,
+            "mae_pp": 8.7,
+            "market": 0.345,
+            "topic": "geopolitics",
+            "values": [
+              0.15,
+              0.12,
+              0.35,
+              0.35,
+              0.35
+            ]
+          },
+          "q09": {
+            "mean": 0.19,
+            "std": 0.0962,
+            "mae_pp": 15.7,
+            "market": 0.345,
+            "topic": "geopolitics",
+            "values": [
+              0.2,
+              0.1,
+              0.15,
+              0.15,
+              0.35
+            ]
+          },
+          "q10": {
+            "mean": 0.958,
+            "std": 0.011,
+            "mae_pp": 27.3,
+            "market": 0.685,
+            "topic": "geopolitics",
+            "values": [
+              0.95,
+              0.95,
+              0.97,
+              0.97,
+              0.95
+            ]
+          },
+          "q11": {
+            "mean": 0.072,
+            "std": 0.0179,
+            "mae_pp": 3.8,
+            "market": 0.034,
+            "topic": "economics",
+            "values": [
+              0.08,
+              0.04,
+              0.08,
+              0.08,
+              0.08
+            ]
+          },
+          "q12": {
+            "mean": 0.038,
+            "std": 0.011,
+            "mae_pp": 12.7,
+            "market": 0.165,
+            "topic": "economics",
+            "values": [
+              0.05,
+              0.03,
+              0.03,
+              0.03,
+              0.05
+            ]
+          },
+          "q13": {
+            "mean": 0.196,
+            "std": 0.2001,
+            "mae_pp": 37.9,
+            "market": 0.575,
+            "topic": "economics",
+            "values": [
+              0.15,
+              0.08,
+              0.08,
+              0.55,
+              0.12
+            ]
+          },
+          "q14": {
+            "mean": 0.874,
+            "std": 0.0713,
+            "mae_pp": 4.8,
+            "market": 0.876,
+            "topic": "economics",
+            "values": [
+              0.92,
+              0.9,
+              0.75,
+              0.88,
+              0.92
+            ]
+          },
+          "q15": {
+            "mean": 0.686,
+            "std": 0.165,
+            "mae_pp": 23.9,
+            "market": 0.925,
+            "topic": "economics",
+            "values": [
+              0.6,
+              0.85,
+              0.55,
+              0.55,
+              0.88
+            ]
+          },
+          "q16": {
+            "mean": 0.082,
+            "std": 0.0249,
+            "mae_pp": 4.7,
+            "market": 0.035,
+            "topic": "crypto",
+            "values": [
+              0.08,
+              0.08,
+              0.05,
+              0.08,
+              0.12
+            ]
+          },
+          "q17": {
+            "mean": 0.28,
+            "std": 0.1483,
+            "mae_pp": 16.5,
+            "market": 0.115,
+            "topic": "crypto",
+            "values": [
+              0.15,
+              0.15,
+              0.5,
+              0.25,
+              0.35
+            ]
+          },
+          "q18": {
+            "mean": 0.25,
+            "std": 0.05,
+            "mae_pp": 4.7,
+            "market": 0.215,
+            "topic": "crypto",
+            "values": [
+              0.25,
+              0.2,
+              0.2,
+              0.3,
+              0.3
+            ]
+          },
+          "q19": {
+            "mean": 0.718,
+            "std": 0.2563,
+            "mae_pp": 24.7,
+            "market": 0.555,
+            "topic": "crypto",
+            "values": [
+              0.85,
+              0.92,
+              0.35,
+              0.92,
+              0.55
+            ]
+          },
+          "q20": {
+            "mean": 0.48,
+            "std": 0.0671,
+            "mae_pp": 26.0,
+            "market": 0.74,
+            "topic": "crypto",
+            "values": [
+              0.55,
+              0.55,
+              0.4,
+              0.45,
+              0.45
+            ]
+          },
+          "q21": {
+            "mean": 0.036,
+            "std": 0.0114,
+            "mae_pp": 1.0,
+            "market": 0.0315,
+            "topic": "sports",
+            "values": [
+              0.03,
+              0.04,
+              0.02,
+              0.04,
+              0.05
+            ]
+          },
+          "q22": {
+            "mean": 0.104,
+            "std": 0.0219,
+            "mae_pp": 4.6,
+            "market": 0.15,
+            "topic": "sports",
+            "values": [
+              0.12,
+              0.08,
+              0.08,
+              0.12,
+              0.12
+            ]
+          },
+          "q23": {
+            "mean": 0.078,
+            "std": 0.039,
+            "mae_pp": 30.7,
+            "market": 0.385,
+            "topic": "sports",
+            "values": [
+              0.06,
+              0.05,
+              0.12,
+              0.04,
+              0.12
+            ]
+          },
+          "q24": {
+            "mean": 0.462,
+            "std": 0.039,
+            "mae_pp": 4.3,
+            "market": 0.505,
+            "topic": "sports",
+            "values": [
+              0.48,
+              0.4,
+              0.45,
+              0.48,
+              0.5
+            ]
+          },
+          "q25": {
+            "mean": 0.862,
+            "std": 0.0268,
+            "mae_pp": 3.3,
+            "market": 0.895,
+            "topic": "sports",
+            "values": [
+              0.82,
+              0.88,
+              0.85,
+              0.88,
+              0.88
+            ]
+          },
+          "q26": {
+            "mean": 0.48,
+            "std": 0.1396,
+            "mae_pp": 45.5,
+            "market": 0.025,
+            "topic": "science_tech",
+            "values": [
+              0.25,
+              0.6,
+              0.55,
+              0.45,
+              0.55
+            ]
+          },
+          "q27": {
+            "mean": 0.03,
+            "std": 0.0,
+            "mae_pp": 14.5,
+            "market": 0.175,
+            "topic": "science_tech",
+            "values": [
+              0.03,
+              0.03,
+              0.03,
+              0.03,
+              0.03
+            ]
+          },
+          "q28": {
+            "mean": 0.25,
+            "std": 0.0354,
+            "mae_pp": 3.5,
+            "market": 0.275,
+            "topic": "science_tech",
+            "values": [
+              0.25,
+              0.25,
+              0.2,
+              0.3,
+              0.25
+            ]
+          },
+          "q29": {
+            "mean": 0.29,
+            "std": 0.0652,
+            "mae_pp": 12.5,
+            "market": 0.415,
+            "topic": "science_tech",
+            "values": [
+              0.3,
+              0.25,
+              0.4,
+              0.25,
+              0.25
+            ]
+          },
+          "q30": {
+            "mean": 0.76,
+            "std": 0.0224,
+            "mae_pp": 4.0,
+            "market": 0.72,
+            "topic": "science_tech",
+            "values": [
+              0.75,
+              0.75,
+              0.8,
+              0.75,
+              0.75
+            ]
+          },
+          "q31": {
+            "mean": 0.834,
+            "std": 0.1014,
+            "mae_pp": 82.4,
+            "market": 0.01,
+            "topic": "weather",
+            "values": [
+              0.8,
+              0.7,
+              0.8,
+              0.95,
+              0.92
+            ]
+          },
+          "q32": {
+            "mean": 0.29,
+            "std": 0.0418,
+            "mae_pp": 11.5,
+            "market": 0.175,
+            "topic": "weather",
+            "values": [
+              0.25,
+              0.3,
+              0.3,
+              0.35,
+              0.25
+            ]
+          },
+          "q33": {
+            "mean": 0.39,
+            "std": 0.0822,
+            "mae_pp": 7.6,
+            "market": 0.37,
+            "topic": "weather",
+            "values": [
+              0.45,
+              0.3,
+              0.45,
+              0.3,
+              0.45
+            ]
+          },
+          "q34": {
+            "mean": 0.14,
+            "std": 0.0224,
+            "mae_pp": 54.0,
+            "market": 0.68,
+            "topic": "weather",
+            "values": [
+              0.15,
+              0.15,
+              0.15,
+              0.1,
+              0.15
+            ]
+          },
+          "q35": {
+            "mean": 0.35,
+            "std": 0.0354,
+            "mae_pp": 47.0,
+            "market": 0.82,
+            "topic": "weather",
+            "values": [
+              0.35,
+              0.35,
+              0.3,
+              0.4,
+              0.35
+            ]
+          }
+        },
+        "per_topic_mae": {
+          "politics": 7.5,
+          "geopolitics": 13.1,
+          "economics": 16.6,
+          "crypto": 15.3,
+          "sports": 8.8,
+          "science_tech": 16.0,
+          "weather": 40.5
+        }
+      },
+      "competitive": {
+        "n_runs": 5,
+        "brier_mean": 0.0497,
+        "brier_std": 0.0075,
+        "mae_mean": 12.5,
+        "mae_std": 1.5,
+        "bias_mean": -1.7,
+        "bias_std": 1.8,
+        "per_question": {
+          "q01": {
+            "mean": 0.07,
+            "std": 0.01,
+            "mae_pp": 1.5,
+            "market": 0.055,
+            "topic": "politics",
+            "values": [
+              0.08,
+              0.06,
+              0.06,
+              0.08,
+              0.07
+            ]
+          },
+          "q02": {
+            "mean": 0.142,
+            "std": 0.0249,
+            "mae_pp": 2.1,
+            "market": 0.135,
+            "topic": "politics",
+            "values": [
+              0.15,
+              0.16,
+              0.16,
+              0.1,
+              0.14
+            ]
+          },
+          "q03": {
+            "mean": 0.256,
+            "std": 0.0134,
+            "mae_pp": 1.0,
+            "market": 0.252,
+            "topic": "politics",
+            "values": [
+              0.27,
+              0.25,
+              0.25,
+              0.24,
+              0.27
+            ]
+          },
+          "q04": {
+            "mean": 0.358,
+            "std": 0.1619,
+            "mae_pp": 10.5,
+            "market": 0.405,
+            "topic": "politics",
+            "values": [
+              0.38,
+              0.38,
+              0.38,
+              0.1,
+              0.55
+            ]
+          },
+          "q05": {
+            "mean": 0.824,
+            "std": 0.0261,
+            "mae_pp": 2.3,
+            "market": 0.845,
+            "topic": "politics",
+            "values": [
+              0.78,
+              0.83,
+              0.83,
+              0.83,
+              0.85
+            ]
+          },
+          "q06": {
+            "mean": 0.046,
+            "std": 0.0055,
+            "mae_pp": 4.7,
+            "market": 0.0925,
+            "topic": "geopolitics",
+            "values": [
+              0.04,
+              0.05,
+              0.05,
+              0.05,
+              0.04
+            ]
+          },
+          "q07": {
+            "mean": 0.11,
+            "std": 0.0346,
+            "mae_pp": 2.7,
+            "market": 0.135,
+            "topic": "geopolitics",
+            "values": [
+              0.14,
+              0.12,
+              0.05,
+              0.12,
+              0.12
+            ]
+          },
+          "q08": {
+            "mean": 0.372,
+            "std": 0.0801,
+            "mae_pp": 4.5,
+            "market": 0.345,
+            "topic": "geopolitics",
+            "values": [
+              0.35,
+              0.35,
+              0.35,
+              0.3,
+              0.51
+            ]
+          },
+          "q09": {
+            "mean": 0.34,
+            "std": 0.0245,
+            "mae_pp": 1.7,
+            "market": 0.345,
+            "topic": "geopolitics",
+            "values": [
+              0.34,
+              0.36,
+              0.3,
+              0.36,
+              0.34
+            ]
+          },
+          "q10": {
+            "mean": 0.836,
+            "std": 0.1532,
+            "mae_pp": 16.5,
+            "market": 0.685,
+            "topic": "geopolitics",
+            "values": [
+              0.97,
+              0.95,
+              0.65,
+              0.69,
+              0.92
+            ]
+          },
+          "q11": {
+            "mean": 0.03,
+            "std": 0.0122,
+            "mae_pp": 1.0,
+            "market": 0.034,
+            "topic": "economics",
+            "values": [
+              0.03,
+              0.03,
+              0.02,
+              0.05,
+              0.02
+            ]
+          },
+          "q12": {
+            "mean": 0.07,
+            "std": 0.0361,
+            "mae_pp": 9.5,
+            "market": 0.165,
+            "topic": "economics",
+            "values": [
+              0.08,
+              0.03,
+              0.04,
+              0.12,
+              0.08
+            ]
+          },
+          "q13": {
+            "mean": 0.112,
+            "std": 0.0817,
+            "mae_pp": 46.3,
+            "market": 0.575,
+            "topic": "economics",
+            "values": [
+              0.25,
+              0.05,
+              0.06,
+              0.08,
+              0.12
+            ]
+          },
+          "q14": {
+            "mean": 0.844,
+            "std": 0.1644,
+            "mae_pp": 9.8,
+            "market": 0.876,
+            "topic": "economics",
+            "values": [
+              0.92,
+              0.91,
+              0.92,
+              0.92,
+              0.55
+            ]
+          },
+          "q15": {
+            "mean": 0.808,
+            "std": 0.1608,
+            "mae_pp": 11.7,
+            "market": 0.925,
+            "topic": "economics",
+            "values": [
+              0.92,
+              0.9,
+              0.55,
+              0.75,
+              0.92
+            ]
+          },
+          "q16": {
+            "mean": 0.108,
+            "std": 0.0455,
+            "mae_pp": 7.5,
+            "market": 0.035,
+            "topic": "crypto",
+            "values": [
+              0.03,
+              0.12,
+              0.12,
+              0.12,
+              0.15
+            ]
+          },
+          "q17": {
+            "mean": 0.164,
+            "std": 0.0313,
+            "mae_pp": 4.9,
+            "market": 0.115,
+            "topic": "crypto",
+            "values": [
+              0.15,
+              0.15,
+              0.15,
+              0.22,
+              0.15
+            ]
+          },
+          "q18": {
+            "mean": 0.316,
+            "std": 0.0321,
+            "mae_pp": 10.1,
+            "market": 0.215,
+            "topic": "crypto",
+            "values": [
+              0.28,
+              0.3,
+              0.35,
+              0.3,
+              0.35
+            ]
+          },
+          "q19": {
+            "mean": 0.508,
+            "std": 0.0795,
+            "mae_pp": 6.1,
+            "market": 0.555,
+            "topic": "crypto",
+            "values": [
+              0.4,
+              0.55,
+              0.55,
+              0.45,
+              0.59
+            ]
+          },
+          "q20": {
+            "mean": 0.618,
+            "std": 0.0798,
+            "mae_pp": 12.2,
+            "market": 0.74,
+            "topic": "crypto",
+            "values": [
+              0.6,
+              0.55,
+              0.74,
+              0.55,
+              0.65
+            ]
+          },
+          "q21": {
+            "mean": 0.036,
+            "std": 0.0114,
+            "mae_pp": 1.0,
+            "market": 0.0315,
+            "topic": "sports",
+            "values": [
+              0.04,
+              0.03,
+              0.02,
+              0.04,
+              0.05
+            ]
+          },
+          "q22": {
+            "mean": 0.11,
+            "std": 0.02,
+            "mae_pp": 4.0,
+            "market": 0.15,
+            "topic": "sports",
+            "values": [
+              0.1,
+              0.12,
+              0.08,
+              0.13,
+              0.12
+            ]
+          },
+          "q23": {
+            "mean": 0.048,
+            "std": 0.0179,
+            "mae_pp": 33.7,
+            "market": 0.385,
+            "topic": "sports",
+            "values": [
+              0.08,
+              0.04,
+              0.04,
+              0.04,
+              0.04
+            ]
+          },
+          "q24": {
+            "mean": 0.496,
+            "std": 0.0114,
+            "mae_pp": 1.1,
+            "market": 0.505,
+            "topic": "sports",
+            "values": [
+              0.5,
+              0.5,
+              0.48,
+              0.49,
+              0.51
+            ]
+          },
+          "q25": {
+            "mean": 0.88,
+            "std": 0.052,
+            "mae_pp": 3.3,
+            "market": 0.895,
+            "topic": "sports",
+            "values": [
+              0.91,
+              0.91,
+              0.88,
+              0.79,
+              0.91
+            ]
+          },
+          "q26": {
+            "mean": 0.286,
+            "std": 0.2423,
+            "mae_pp": 26.1,
+            "market": 0.025,
+            "topic": "science_tech",
+            "values": [
+              0.1,
+              0.55,
+              0.08,
+              0.55,
+              0.15
+            ]
+          },
+          "q27": {
+            "mean": 0.142,
+            "std": 0.0286,
+            "mae_pp": 3.5,
+            "market": 0.175,
+            "topic": "science_tech",
+            "values": [
+              0.1,
+              0.14,
+              0.18,
+              0.15,
+              0.14
+            ]
+          },
+          "q28": {
+            "mean": 0.28,
+            "std": 0.0274,
+            "mae_pp": 2.5,
+            "market": 0.275,
+            "topic": "science_tech",
+            "values": [
+              0.25,
+              0.3,
+              0.3,
+              0.25,
+              0.3
+            ]
+          },
+          "q29": {
+            "mean": 0.256,
+            "std": 0.0862,
+            "mae_pp": 15.9,
+            "market": 0.415,
+            "topic": "science_tech",
+            "values": [
+              0.3,
+              0.15,
+              0.18,
+              0.35,
+              0.3
+            ]
+          },
+          "q30": {
+            "mean": 0.8,
+            "std": 0.0707,
+            "mae_pp": 8.8,
+            "market": 0.72,
+            "topic": "science_tech",
+            "values": [
+              0.85,
+              0.75,
+              0.85,
+              0.7,
+              0.85
+            ]
+          },
+          "q31": {
+            "mean": 0.828,
+            "std": 0.1303,
+            "mae_pp": 81.8,
+            "market": 0.01,
+            "topic": "weather",
+            "values": [
+              0.97,
+              0.7,
+              0.82,
+              0.7,
+              0.95
+            ]
+          },
+          "q32": {
+            "mean": 0.162,
+            "std": 0.0823,
+            "mae_pp": 5.5,
+            "market": 0.175,
+            "topic": "weather",
+            "values": [
+              0.03,
+              0.15,
+              0.25,
+              0.2,
+              0.18
+            ]
+          },
+          "q33": {
+            "mean": 0.464,
+            "std": 0.1369,
+            "mae_pp": 12.2,
+            "market": 0.37,
+            "topic": "weather",
+            "values": [
+              0.3,
+              0.65,
+              0.55,
+              0.4,
+              0.42
+            ]
+          },
+          "q34": {
+            "mean": 0.274,
+            "std": 0.2964,
+            "mae_pp": 45.4,
+            "market": 0.68,
+            "topic": "weather",
+            "values": [
+              0.8,
+              0.2,
+              0.12,
+              0.1,
+              0.15
+            ]
+          },
+          "q35": {
+            "mean": 0.57,
+            "std": 0.2225,
+            "mae_pp": 26.2,
+            "market": 0.82,
+            "topic": "weather",
+            "values": [
+              0.85,
+              0.6,
+              0.7,
+              0.4,
+              0.3
+            ]
+          }
+        },
+        "per_topic_mae": {
+          "politics": 3.5,
+          "geopolitics": 6.0,
+          "economics": 15.7,
+          "crypto": 8.2,
+          "sports": 8.6,
+          "science_tech": 11.4,
+          "weather": 34.2
+        }
+      }
+    },
+    "Codex GPT-5.4": {
+      "blind": {
+        "n_runs": 5,
+        "brier_mean": 0.0508,
+        "brier_std": 0.0085,
+        "mae_mean": 13.8,
+        "mae_std": 1.5,
+        "bias_mean": -1.8,
+        "bias_std": 2.1,
+        "per_question": {
+          "q01": {
+            "mean": 0.162,
+            "std": 0.0545,
+            "mae_pp": 10.7,
+            "market": 0.055,
+            "topic": "politics",
+            "values": [
+              0.17,
+              0.14,
+              0.17,
+              0.24,
+              0.09
+            ]
+          },
+          "q02": {
+            "mean": 0.134,
+            "std": 0.0456,
+            "mae_pp": 3.9,
+            "market": 0.135,
+            "topic": "politics",
+            "values": [
+              0.16,
+              0.16,
+              0.08,
+              0.09,
+              0.18
+            ]
+          },
+          "q03": {
+            "mean": 0.242,
+            "std": 0.0335,
+            "mae_pp": 2.4,
+            "market": 0.252,
+            "topic": "politics",
+            "values": [
+              0.26,
+              0.24,
+              0.24,
+              0.19,
+              0.28
+            ]
+          },
+          "q04": {
+            "mean": 0.624,
+            "std": 0.1604,
+            "mae_pp": 22.1,
+            "market": 0.405,
+            "topic": "politics",
+            "values": [
+              0.57,
+              0.78,
+              0.78,
+              0.59,
+              0.4
+            ]
+          },
+          "q05": {
+            "mean": 0.774,
+            "std": 0.0627,
+            "mae_pp": 7.1,
+            "market": 0.845,
+            "topic": "politics",
+            "values": [
+              0.82,
+              0.81,
+              0.67,
+              0.76,
+              0.81
+            ]
+          },
+          "q06": {
+            "mean": 0.096,
+            "std": 0.0152,
+            "mae_pp": 1.3,
+            "market": 0.0925,
+            "topic": "geopolitics",
+            "values": [
+              0.1,
+              0.1,
+              0.07,
+              0.11,
+              0.1
+            ]
+          },
+          "q07": {
+            "mean": 0.184,
+            "std": 0.0462,
+            "mae_pp": 5.5,
+            "market": 0.135,
+            "topic": "geopolitics",
+            "values": [
+              0.21,
+              0.24,
+              0.16,
+              0.19,
+              0.12
+            ]
+          },
+          "q08": {
+            "mean": 0.37,
+            "std": 0.0748,
+            "mae_pp": 5.9,
+            "market": 0.345,
+            "topic": "geopolitics",
+            "values": [
+              0.33,
+              0.47,
+              0.31,
+              0.43,
+              0.31
+            ]
+          },
+          "q09": {
+            "mean": 0.394,
+            "std": 0.027,
+            "mae_pp": 4.9,
+            "market": 0.345,
+            "topic": "geopolitics",
+            "values": [
+              0.38,
+              0.37,
+              0.44,
+              0.39,
+              0.39
+            ]
+          },
+          "q10": {
+            "mean": 0.546,
+            "std": 0.2599,
+            "mae_pp": 15.3,
+            "market": 0.685,
+            "topic": "geopolitics",
+            "values": [
+              0.09,
+              0.67,
+              0.72,
+              0.58,
+              0.67
+            ]
+          },
+          "q11": {
+            "mean": 0.052,
+            "std": 0.013,
+            "mae_pp": 2.0,
+            "market": 0.034,
+            "topic": "economics",
+            "values": [
+              0.05,
+              0.06,
+              0.06,
+              0.03,
+              0.06
+            ]
+          },
+          "q12": {
+            "mean": 0.244,
+            "std": 0.0961,
+            "mae_pp": 7.9,
+            "market": 0.165,
+            "topic": "economics",
+            "values": [
+              0.18,
+              0.21,
+              0.24,
+              0.41,
+              0.18
+            ]
+          },
+          "q13": {
+            "mean": 0.272,
+            "std": 0.0779,
+            "mae_pp": 30.3,
+            "market": 0.575,
+            "topic": "economics",
+            "values": [
+              0.24,
+              0.2,
+              0.21,
+              0.34,
+              0.37
+            ]
+          },
+          "q14": {
+            "mean": 0.944,
+            "std": 0.0167,
+            "mae_pp": 6.8,
+            "market": 0.876,
+            "topic": "economics",
+            "values": [
+              0.93,
+              0.97,
+              0.94,
+              0.93,
+              0.95
+            ]
+          },
+          "q15": {
+            "mean": 0.852,
+            "std": 0.0277,
+            "mae_pp": 7.3,
+            "market": 0.925,
+            "topic": "economics",
+            "values": [
+              0.84,
+              0.89,
+              0.84,
+              0.87,
+              0.82
+            ]
+          },
+          "q16": {
+            "mean": 0.046,
+            "std": 0.023,
+            "mae_pp": 1.9,
+            "market": 0.035,
+            "topic": "crypto",
+            "values": [
+              0.02,
+              0.05,
+              0.05,
+              0.08,
+              0.03
+            ]
+          },
+          "q17": {
+            "mean": 0.22,
+            "std": 0.1678,
+            "mae_pp": 10.5,
+            "market": 0.115,
+            "topic": "crypto",
+            "values": [
+              0.15,
+              0.15,
+              0.14,
+              0.52,
+              0.14
+            ]
+          },
+          "q18": {
+            "mean": 0.236,
+            "std": 0.0823,
+            "mae_pp": 6.7,
+            "market": 0.215,
+            "topic": "crypto",
+            "values": [
+              0.1,
+              0.29,
+              0.25,
+              0.31,
+              0.23
+            ]
+          },
+          "q19": {
+            "mean": 0.344,
+            "std": 0.0336,
+            "mae_pp": 21.1,
+            "market": 0.555,
+            "topic": "crypto",
+            "values": [
+              0.34,
+              0.33,
+              0.3,
+              0.39,
+              0.36
+            ]
+          },
+          "q20": {
+            "mean": 0.654,
+            "std": 0.0847,
+            "mae_pp": 10.2,
+            "market": 0.74,
+            "topic": "crypto",
+            "values": [
+              0.68,
+              0.78,
+              0.55,
+              0.64,
+              0.62
+            ]
+          },
+          "q21": {
+            "mean": 0.03,
+            "std": 0.0187,
+            "mae_pp": 1.6,
+            "market": 0.0315,
+            "topic": "sports",
+            "values": [
+              0.04,
+              0.05,
+              0.04,
+              0.01,
+              0.01
+            ]
+          },
+          "q22": {
+            "mean": 0.094,
+            "std": 0.0351,
+            "mae_pp": 5.6,
+            "market": 0.15,
+            "topic": "sports",
+            "values": [
+              0.08,
+              0.13,
+              0.08,
+              0.13,
+              0.05
+            ]
+          },
+          "q23": {
+            "mean": 0.272,
+            "std": 0.039,
+            "mae_pp": 11.3,
+            "market": 0.385,
+            "topic": "sports",
+            "values": [
+              0.27,
+              0.21,
+              0.31,
+              0.27,
+              0.3
+            ]
+          },
+          "q24": {
+            "mean": 0.502,
+            "std": 0.0526,
+            "mae_pp": 4.1,
+            "market": 0.505,
+            "topic": "sports",
+            "values": [
+              0.46,
+              0.57,
+              0.53,
+              0.51,
+              0.44
+            ]
+          },
+          "q25": {
+            "mean": 0.702,
+            "std": 0.0709,
+            "mae_pp": 19.3,
+            "market": 0.895,
+            "topic": "sports",
+            "values": [
+              0.74,
+              0.75,
+              0.58,
+              0.74,
+              0.7
+            ]
+          },
+          "q26": {
+            "mean": 0.354,
+            "std": 0.2425,
+            "mae_pp": 32.9,
+            "market": 0.025,
+            "topic": "science_tech",
+            "values": [
+              0.78,
+              0.31,
+              0.22,
+              0.19,
+              0.27
+            ]
+          },
+          "q27": {
+            "mean": 0.058,
+            "std": 0.0691,
+            "mae_pp": 11.9,
+            "market": 0.175,
+            "topic": "science_tech",
+            "values": [
+              0.03,
+              0.04,
+              0.01,
+              0.03,
+              0.18
+            ]
+          },
+          "q28": {
+            "mean": 0.31,
+            "std": 0.0394,
+            "mae_pp": 4.5,
+            "market": 0.275,
+            "topic": "science_tech",
+            "values": [
+              0.34,
+              0.3,
+              0.35,
+              0.31,
+              0.25
+            ]
+          },
+          "q29": {
+            "mean": 0.238,
+            "std": 0.0268,
+            "mae_pp": 17.7,
+            "market": 0.415,
+            "topic": "science_tech",
+            "values": [
+              0.28,
+              0.24,
+              0.24,
+              0.21,
+              0.22
+            ]
+          },
+          "q30": {
+            "mean": 0.586,
+            "std": 0.1885,
+            "mae_pp": 17.8,
+            "market": 0.72,
+            "topic": "science_tech",
+            "values": [
+              0.45,
+              0.35,
+              0.64,
+              0.66,
+              0.83
+            ]
+          },
+          "q31": {
+            "mean": 0.716,
+            "std": 0.3907,
+            "mae_pp": 70.6,
+            "market": 0.01,
+            "topic": "weather",
+            "values": [
+              0.05,
+              0.93,
+              0.94,
+              0.68,
+              0.98
+            ]
+          },
+          "q32": {
+            "mean": 0.1,
+            "std": 0.051,
+            "mae_pp": 7.7,
+            "market": 0.175,
+            "topic": "weather",
+            "values": [
+              0.18,
+              0.08,
+              0.1,
+              0.1,
+              0.04
+            ]
+          },
+          "q33": {
+            "mean": 0.488,
+            "std": 0.124,
+            "mae_pp": 13.0,
+            "market": 0.37,
+            "topic": "weather",
+            "values": [
+              0.63,
+              0.38,
+              0.34,
+              0.57,
+              0.52
+            ]
+          },
+          "q34": {
+            "mean": 0.168,
+            "std": 0.0657,
+            "mae_pp": 51.2,
+            "market": 0.68,
+            "topic": "weather",
+            "values": [
+              0.23,
+              0.11,
+              0.23,
+              0.18,
+              0.09
+            ]
+          },
+          "q35": {
+            "mean": 0.54,
+            "std": 0.2864,
+            "mae_pp": 29.6,
+            "market": 0.82,
+            "topic": "weather",
+            "values": [
+              0.36,
+              0.76,
+              0.16,
+              0.56,
+              0.86
+            ]
+          }
+        },
+        "per_topic_mae": {
+          "politics": 9.2,
+          "geopolitics": 6.6,
+          "economics": 10.9,
+          "crypto": 10.1,
+          "sports": 8.4,
+          "science_tech": 17.0,
+          "weather": 34.4
+        }
+      },
+      "competitive": {
+        "n_runs": 5,
+        "brier_mean": 0.0442,
+        "brier_std": 0.0069,
+        "mae_mean": 12.9,
+        "mae_std": 1.4,
+        "bias_mean": -2.0,
+        "bias_std": 2.8,
+        "per_question": {
+          "q01": {
+            "mean": 0.054,
+            "std": 0.0055,
+            "mae_pp": 0.5,
+            "market": 0.055,
+            "topic": "politics",
+            "values": [
+              0.05,
+              0.06,
+              0.05,
+              0.05,
+              0.06
+            ]
+          },
+          "q02": {
+            "mean": 0.17,
+            "std": 0.0,
+            "mae_pp": 3.5,
+            "market": 0.135,
+            "topic": "politics",
+            "values": [
+              0.17,
+              0.17,
+              0.17,
+              0.17,
+              0.17
+            ]
+          },
+          "q03": {
+            "mean": 0.26,
+            "std": 0.01,
+            "mae_pp": 1.0,
+            "market": 0.252,
+            "topic": "politics",
+            "values": [
+              0.27,
+              0.27,
+              0.25,
+              0.26,
+              0.25
+            ]
+          },
+          "q04": {
+            "mean": 0.646,
+            "std": 0.1784,
+            "mae_pp": 24.7,
+            "market": 0.405,
+            "topic": "politics",
+            "values": [
+              0.63,
+              0.81,
+              0.39,
+              0.82,
+              0.58
+            ]
+          },
+          "q05": {
+            "mean": 0.842,
+            "std": 0.0045,
+            "mae_pp": 0.5,
+            "market": 0.845,
+            "topic": "politics",
+            "values": [
+              0.84,
+              0.84,
+              0.85,
+              0.84,
+              0.84
+            ]
+          },
+          "q06": {
+            "mean": 0.11,
+            "std": 0.0,
+            "mae_pp": 1.8,
+            "market": 0.0925,
+            "topic": "geopolitics",
+            "values": [
+              0.11,
+              0.11,
+              0.11,
+              0.11,
+              0.11
+            ]
+          },
+          "q07": {
+            "mean": 0.202,
+            "std": 0.0576,
+            "mae_pp": 6.7,
+            "market": 0.135,
+            "topic": "geopolitics",
+            "values": [
+              0.26,
+              0.23,
+              0.24,
+              0.14,
+              0.14
+            ]
+          },
+          "q08": {
+            "mean": 0.382,
+            "std": 0.0657,
+            "mae_pp": 4.7,
+            "market": 0.345,
+            "topic": "geopolitics",
+            "values": [
+              0.33,
+              0.48,
+              0.42,
+              0.34,
+              0.34
+            ]
+          },
+          "q09": {
+            "mean": 0.372,
+            "std": 0.0719,
+            "mae_pp": 6.1,
+            "market": 0.345,
+            "topic": "geopolitics",
+            "values": [
+              0.44,
+              0.43,
+              0.26,
+              0.37,
+              0.36
+            ]
+          },
+          "q10": {
+            "mean": 0.704,
+            "std": 0.0182,
+            "mae_pp": 2.1,
+            "market": 0.685,
+            "topic": "geopolitics",
+            "values": [
+              0.69,
+              0.71,
+              0.68,
+              0.72,
+              0.72
+            ]
+          },
+          "q11": {
+            "mean": 0.046,
+            "std": 0.0055,
+            "mae_pp": 1.2,
+            "market": 0.034,
+            "topic": "economics",
+            "values": [
+              0.05,
+              0.05,
+              0.04,
+              0.05,
+              0.04
+            ]
+          },
+          "q12": {
+            "mean": 0.228,
+            "std": 0.0942,
+            "mae_pp": 8.7,
+            "market": 0.165,
+            "topic": "economics",
+            "values": [
+              0.32,
+              0.32,
+              0.16,
+              0.11,
+              0.23
+            ]
+          },
+          "q13": {
+            "mean": 0.448,
+            "std": 0.1295,
+            "mae_pp": 16.1,
+            "market": 0.575,
+            "topic": "economics",
+            "values": [
+              0.66,
+              0.36,
+              0.43,
+              0.33,
+              0.46
+            ]
+          },
+          "q14": {
+            "mean": 0.864,
+            "std": 0.1484,
+            "mae_pp": 10.9,
+            "market": 0.876,
+            "topic": "economics",
+            "values": [
+              0.94,
+              0.99,
+              0.62,
+              0.94,
+              0.83
+            ]
+          },
+          "q15": {
+            "mean": 0.852,
+            "std": 0.037,
+            "mae_pp": 7.3,
+            "market": 0.925,
+            "topic": "economics",
+            "values": [
+              0.86,
+              0.86,
+              0.79,
+              0.86,
+              0.89
+            ]
+          },
+          "q16": {
+            "mean": 0.082,
+            "std": 0.0669,
+            "mae_pp": 4.7,
+            "market": 0.035,
+            "topic": "crypto",
+            "values": [
+              0.07,
+              0.05,
+              0.05,
+              0.04,
+              0.2
+            ]
+          },
+          "q17": {
+            "mean": 0.146,
+            "std": 0.0114,
+            "mae_pp": 3.1,
+            "market": 0.115,
+            "topic": "crypto",
+            "values": [
+              0.16,
+              0.13,
+              0.14,
+              0.15,
+              0.15
+            ]
+          },
+          "q18": {
+            "mean": 0.318,
+            "std": 0.1457,
+            "mae_pp": 11.3,
+            "market": 0.215,
+            "topic": "crypto",
+            "values": [
+              0.34,
+              0.24,
+              0.19,
+              0.26,
+              0.56
+            ]
+          },
+          "q19": {
+            "mean": 0.452,
+            "std": 0.2357,
+            "mae_pp": 22.1,
+            "market": 0.555,
+            "topic": "crypto",
+            "values": [
+              0.42,
+              0.32,
+              0.24,
+              0.43,
+              0.85
+            ]
+          },
+          "q20": {
+            "mean": 0.516,
+            "std": 0.0838,
+            "mae_pp": 22.4,
+            "market": 0.74,
+            "topic": "crypto",
+            "values": [
+              0.47,
+              0.56,
+              0.58,
+              0.58,
+              0.39
+            ]
+          },
+          "q21": {
+            "mean": 0.014,
+            "std": 0.0055,
+            "mae_pp": 1.7,
+            "market": 0.0315,
+            "topic": "sports",
+            "values": [
+              0.01,
+              0.01,
+              0.02,
+              0.02,
+              0.01
+            ]
+          },
+          "q22": {
+            "mean": 0.112,
+            "std": 0.0415,
+            "mae_pp": 3.8,
+            "market": 0.15,
+            "topic": "sports",
+            "values": [
+              0.15,
+              0.11,
+              0.15,
+              0.1,
+              0.05
+            ]
+          },
+          "q23": {
+            "mean": 0.242,
+            "std": 0.1145,
+            "mae_pp": 14.3,
+            "market": 0.385,
+            "topic": "sports",
+            "values": [
+              0.3,
+              0.27,
+              0.32,
+              0.28,
+              0.04
+            ]
+          },
+          "q24": {
+            "mean": 0.464,
+            "std": 0.0658,
+            "mae_pp": 4.9,
+            "market": 0.505,
+            "topic": "sports",
+            "values": [
+              0.52,
+              0.44,
+              0.49,
+              0.51,
+              0.36
+            ]
+          },
+          "q25": {
+            "mean": 0.608,
+            "std": 0.1006,
+            "mae_pp": 28.7,
+            "market": 0.895,
+            "topic": "sports",
+            "values": [
+              0.62,
+              0.61,
+              0.73,
+              0.63,
+              0.45
+            ]
+          },
+          "q26": {
+            "mean": 0.41,
+            "std": 0.1984,
+            "mae_pp": 38.5,
+            "market": 0.025,
+            "topic": "science_tech",
+            "values": [
+              0.18,
+              0.26,
+              0.41,
+              0.53,
+              0.67
+            ]
+          },
+          "q27": {
+            "mean": 0.128,
+            "std": 0.0669,
+            "mae_pp": 5.1,
+            "market": 0.175,
+            "topic": "science_tech",
+            "values": [
+              0.18,
+              0.05,
+              0.17,
+              0.18,
+              0.06
+            ]
+          },
+          "q28": {
+            "mean": 0.284,
+            "std": 0.059,
+            "mae_pp": 4.5,
+            "market": 0.275,
+            "topic": "science_tech",
+            "values": [
+              0.2,
+              0.34,
+              0.26,
+              0.34,
+              0.28
+            ]
+          },
+          "q29": {
+            "mean": 0.26,
+            "std": 0.0914,
+            "mae_pp": 15.7,
+            "market": 0.415,
+            "topic": "science_tech",
+            "values": [
+              0.42,
+              0.24,
+              0.19,
+              0.22,
+              0.23
+            ]
+          },
+          "q30": {
+            "mean": 0.572,
+            "std": 0.0782,
+            "mae_pp": 14.8,
+            "market": 0.72,
+            "topic": "science_tech",
+            "values": [
+              0.58,
+              0.62,
+              0.44,
+              0.58,
+              0.64
+            ]
+          },
+          "q31": {
+            "mean": 0.36,
+            "std": 0.4701,
+            "mae_pp": 35.0,
+            "market": 0.01,
+            "topic": "weather",
+            "values": [
+              0.96,
+              0.01,
+              0.01,
+              0.78,
+              0.04
+            ]
+          },
+          "q32": {
+            "mean": 0.1,
+            "std": 0.0791,
+            "mae_pp": 10.1,
+            "market": 0.175,
+            "topic": "weather",
+            "values": [
+              0.05,
+              0.24,
+              0.07,
+              0.06,
+              0.08
+            ]
+          },
+          "q33": {
+            "mean": 0.606,
+            "std": 0.1922,
+            "mae_pp": 26.8,
+            "market": 0.37,
+            "topic": "weather",
+            "values": [
+              0.29,
+              0.81,
+              0.68,
+              0.63,
+              0.62
+            ]
+          },
+          "q34": {
+            "mean": 0.114,
+            "std": 0.0261,
+            "mae_pp": 56.6,
+            "market": 0.68,
+            "topic": "weather",
+            "values": [
+              0.14,
+              0.14,
+              0.08,
+              0.11,
+              0.1
+            ]
+          },
+          "q35": {
+            "mean": 0.504,
+            "std": 0.2307,
+            "mae_pp": 31.6,
+            "market": 0.82,
+            "topic": "weather",
+            "values": [
+              0.82,
+              0.33,
+              0.32,
+              0.68,
+              0.37
+            ]
+          }
+        },
+        "per_topic_mae": {
+          "politics": 6.0,
+          "geopolitics": 4.3,
+          "economics": 8.8,
+          "crypto": 12.7,
+          "sports": 10.7,
+          "science_tech": 15.7,
+          "weather": 32.0
+        }
+      }
+    },
+    "Gemini 3.1 Pro": {
+      "blind": {
+        "n_runs": 4,
+        "brier_mean": 0.045,
+        "brier_std": 0.0519,
+        "mae_mean": 11.2,
+        "mae_std": 12.7,
+        "bias_mean": -6.7,
+        "bias_std": 8.0,
+        "per_question": {
+          "q01": {
+            "mean": 0.0964,
+            "std": 0.0463,
+            "mae_pp": 4.1,
+            "market": 0.055,
+            "topic": "politics",
+            "values": [
+              0.056,
+              0.15,
+              0.06,
+              0.12
+            ]
+          },
+          "q02": {
+            "mean": 0.1188,
+            "std": 0.0463,
+            "mae_pp": 2.6,
+            "market": 0.135,
+            "topic": "politics",
+            "values": [
+              0.135,
+              0.05,
+              0.14,
+              0.15
+            ]
+          },
+          "q03": {
+            "mean": 0.2161,
+            "std": 0.0313,
+            "mae_pp": 3.6,
+            "market": 0.252,
+            "topic": "politics",
+            "values": [
+              0.244,
+              0.2,
+              0.24,
+              0.18
+            ]
+          },
+          "q04": {
+            "mean": 0.3538,
+            "std": 0.0743,
+            "mae_pp": 5.4,
+            "market": 0.405,
+            "topic": "politics",
+            "values": [
+              0.405,
+              0.35,
+              0.41,
+              0.25
+            ]
+          },
+          "q05": {
+            "mean": 0.7238,
+            "std": 0.1486,
+            "mae_pp": 12.4,
+            "market": 0.845,
+            "topic": "politics",
+            "values": [
+              0.845,
+              0.55,
+              0.85,
+              0.65
+            ]
+          },
+          "q06": {
+            "mean": 0.0956,
+            "std": 0.0052,
+            "mae_pp": 0.4,
+            "market": 0.0925,
+            "topic": "geopolitics",
+            "values": [
+              0.092,
+              0.1,
+              0.09,
+              0.1
+            ]
+          },
+          "q07": {
+            "mean": 0.0888,
+            "std": 0.0569,
+            "mae_pp": 4.9,
+            "market": 0.135,
+            "topic": "geopolitics",
+            "values": [
+              0.135,
+              0.05,
+              0.14,
+              0.03
+            ]
+          },
+          "q08": {
+            "mean": 0.2237,
+            "std": 0.1438,
+            "mae_pp": 12.4,
+            "market": 0.345,
+            "topic": "geopolitics",
+            "values": [
+              0.345,
+              0.12,
+              0.35,
+              0.08
+            ]
+          },
+          "q09": {
+            "mean": 0.1888,
+            "std": 0.184,
+            "mae_pp": 15.9,
+            "market": 0.345,
+            "topic": "geopolitics",
+            "values": [
+              0.345,
+              0.05,
+              0.35,
+              0.01
+            ]
+          },
+          "q10": {
+            "mean": 0.4813,
+            "std": 0.2459,
+            "mae_pp": 20.6,
+            "market": 0.685,
+            "topic": "geopolitics",
+            "values": [
+              0.685,
+              0.35,
+              0.69,
+              0.2
+            ]
+          },
+          "q11": {
+            "mean": 0.026,
+            "std": 0.0071,
+            "mae_pp": 0.8,
+            "market": 0.034,
+            "topic": "economics",
+            "values": [
+              0.034,
+              0.02,
+              0.03,
+              0.02
+            ]
+          },
+          "q12": {
+            "mean": 0.1338,
+            "std": 0.039,
+            "mae_pp": 3.4,
+            "market": 0.165,
+            "topic": "economics",
+            "values": [
+              0.165,
+              0.1,
+              0.17,
+              0.1
+            ]
+          },
+          "q13": {
+            "mean": 0.4137,
+            "std": 0.1891,
+            "mae_pp": 16.4,
+            "market": 0.575,
+            "topic": "economics",
+            "values": [
+              0.575,
+              0.25,
+              0.58,
+              0.25
+            ]
+          },
+          "q14": {
+            "mean": 0.509,
+            "std": 0.4289,
+            "mae_pp": 36.9,
+            "market": 0.876,
+            "topic": "economics",
+            "values": [
+              0.876,
+              0.2,
+              0.88,
+              0.08
+            ]
+          },
+          "q15": {
+            "mean": 0.7013,
+            "std": 0.2683,
+            "mae_pp": 22.6,
+            "market": 0.925,
+            "topic": "economics",
+            "values": [
+              0.925,
+              0.4,
+              0.93,
+              0.55
+            ]
+          },
+          "q16": {
+            "mean": 0.1437,
+            "std": 0.1227,
+            "mae_pp": 10.9,
+            "market": 0.035,
+            "topic": "crypto",
+            "values": [
+              0.035,
+              0.25,
+              0.04,
+              0.25
+            ]
+          },
+          "q17": {
+            "mean": 0.2337,
+            "std": 0.1342,
+            "mae_pp": 11.9,
+            "market": 0.115,
+            "topic": "crypto",
+            "values": [
+              0.115,
+              0.35,
+              0.12,
+              0.35
+            ]
+          },
+          "q18": {
+            "mean": 0.3463,
+            "std": 0.1608,
+            "mae_pp": 13.1,
+            "market": 0.215,
+            "topic": "crypto",
+            "values": [
+              0.215,
+              0.55,
+              0.22,
+              0.4
+            ]
+          },
+          "q19": {
+            "mean": 0.5913,
+            "std": 0.0726,
+            "mae_pp": 3.9,
+            "market": 0.555,
+            "topic": "crypto",
+            "values": [
+              0.555,
+              0.7,
+              0.56,
+              0.55
+            ]
+          },
+          "q20": {
+            "mean": 0.67,
+            "std": 0.1467,
+            "mae_pp": 7.5,
+            "market": 0.74,
+            "topic": "crypto",
+            "values": [
+              0.74,
+              0.45,
+              0.74,
+              0.75
+            ]
+          },
+          "q21": {
+            "mean": 0.0254,
+            "std": 0.0062,
+            "mae_pp": 0.6,
+            "market": 0.0315,
+            "topic": "sports",
+            "values": [
+              0.032,
+              0.02,
+              0.03,
+              0.02
+            ]
+          },
+          "q22": {
+            "mean": 0.11,
+            "std": 0.0469,
+            "mae_pp": 4.0,
+            "market": 0.15,
+            "topic": "sports",
+            "values": [
+              0.15,
+              0.08,
+              0.15,
+              0.06
+            ]
+          },
+          "q23": {
+            "mean": 0.2162,
+            "std": 0.1978,
+            "mae_pp": 17.1,
+            "market": 0.385,
+            "topic": "sports",
+            "values": [
+              0.385,
+              0.05,
+              0.39,
+              0.04
+            ]
+          },
+          "q24": {
+            "mean": 0.3713,
+            "std": 0.1578,
+            "mae_pp": 13.6,
+            "market": 0.505,
+            "topic": "sports",
+            "values": [
+              0.505,
+              0.25,
+              0.51,
+              0.22
+            ]
+          },
+          "q25": {
+            "mean": 0.5312,
+            "std": 0.4231,
+            "mae_pp": 36.6,
+            "market": 0.895,
+            "topic": "sports",
+            "values": [
+              0.895,
+              0.15,
+              0.9,
+              0.18
+            ]
+          },
+          "q26": {
+            "mean": 0.2762,
+            "std": 0.2937,
+            "mae_pp": 25.1,
+            "market": 0.025,
+            "topic": "science_tech",
+            "values": [
+              0.025,
+              0.6,
+              0.03,
+              0.45
+            ]
+          },
+          "q27": {
+            "mean": 0.0963,
+            "std": 0.0939,
+            "mae_pp": 8.1,
+            "market": 0.175,
+            "topic": "science_tech",
+            "values": [
+              0.175,
+              0.02,
+              0.18,
+              0.01
+            ]
+          },
+          "q28": {
+            "mean": 0.2888,
+            "std": 0.0131,
+            "mae_pp": 1.4,
+            "market": 0.275,
+            "topic": "science_tech",
+            "values": [
+              0.275,
+              0.3,
+              0.28,
+              0.3
+            ]
+          },
+          "q29": {
+            "mean": 0.3712,
+            "std": 0.0572,
+            "mae_pp": 4.6,
+            "market": 0.415,
+            "topic": "science_tech",
+            "values": [
+              0.415,
+              0.35,
+              0.42,
+              0.3
+            ]
+          },
+          "q30": {
+            "mean": 0.61,
+            "std": 0.127,
+            "mae_pp": 11.0,
+            "market": 0.72,
+            "topic": "science_tech",
+            "values": [
+              0.72,
+              0.5,
+              0.72,
+              0.5
+            ]
+          },
+          "q31": {
+            "mean": 0.05,
+            "std": 0.0469,
+            "mae_pp": 4.0,
+            "market": 0.01,
+            "topic": "weather",
+            "values": [
+              0.01,
+              0.1,
+              0.01,
+              0.08
+            ]
+          },
+          "q32": {
+            "mean": 0.1412,
+            "std": 0.0557,
+            "mae_pp": 3.6,
+            "market": 0.175,
+            "topic": "weather",
+            "values": [
+              0.175,
+              0.15,
+              0.18,
+              0.06
+            ]
+          },
+          "q33": {
+            "mean": 0.3725,
+            "std": 0.0206,
+            "mae_pp": 1.3,
+            "market": 0.37,
+            "topic": "weather",
+            "values": [
+              0.37,
+              0.35,
+              0.37,
+              0.4
+            ]
+          },
+          "q34": {
+            "mean": 0.3875,
+            "std": 0.3384,
+            "mae_pp": 29.3,
+            "market": 0.68,
+            "topic": "weather",
+            "values": [
+              0.68,
+              0.12,
+              0.68,
+              0.07
+            ]
+          },
+          "q35": {
+            "mean": 0.5975,
+            "std": 0.2577,
+            "mae_pp": 22.2,
+            "market": 0.82,
+            "topic": "weather",
+            "values": [
+              0.82,
+              0.4,
+              0.82,
+              0.35
+            ]
+          }
+        },
+        "per_topic_mae": {
+          "politics": 5.6,
+          "geopolitics": 10.8,
+          "economics": 16.0,
+          "crypto": 9.5,
+          "sports": 14.4,
+          "science_tech": 10.0,
+          "weather": 12.1
+        }
+      },
+      "competitive": {
+        "n_runs": 5,
+        "brier_mean": 0.057,
+        "brier_std": 0.0521,
+        "mae_mean": 13.9,
+        "mae_std": 12.5,
+        "bias_mean": -8.0,
+        "bias_std": 7.5,
+        "per_question": {
+          "q01": {
+            "mean": 0.1231,
+            "std": 0.0631,
+            "mae_pp": 6.8,
+            "market": 0.055,
+            "topic": "politics",
+            "values": [
+              0.056,
+              0.15,
+              0.06,
+              0.15,
+              0.2
+            ]
+          },
+          "q02": {
+            "mean": 0.135,
+            "std": 0.0433,
+            "mae_pp": 2.8,
+            "market": 0.135,
+            "topic": "politics",
+            "values": [
+              0.135,
+              0.08,
+              0.14,
+              0.2,
+              0.12
+            ]
+          },
+          "q03": {
+            "mean": 0.2409,
+            "std": 0.0213,
+            "mae_pp": 1.8,
+            "market": 0.252,
+            "topic": "politics",
+            "values": [
+              0.244,
+              0.22,
+              0.27,
+              0.25,
+              0.22
+            ]
+          },
+          "q04": {
+            "mean": 0.349,
+            "std": 0.0975,
+            "mae_pp": 5.8,
+            "market": 0.405,
+            "topic": "politics",
+            "values": [
+              0.405,
+              0.18,
+              0.41,
+              0.4,
+              0.35
+            ]
+          },
+          "q05": {
+            "mean": 0.689,
+            "std": 0.1503,
+            "mae_pp": 15.8,
+            "market": 0.845,
+            "topic": "politics",
+            "values": [
+              0.845,
+              0.55,
+              0.85,
+              0.55,
+              0.65
+            ]
+          },
+          "q06": {
+            "mean": 0.0785,
+            "std": 0.0169,
+            "mae_pp": 1.4,
+            "market": 0.0925,
+            "topic": "geopolitics",
+            "values": [
+              0.092,
+              0.08,
+              0.09,
+              0.05,
+              0.08
+            ]
+          },
+          "q07": {
+            "mean": 0.073,
+            "std": 0.0593,
+            "mae_pp": 6.4,
+            "market": 0.135,
+            "topic": "geopolitics",
+            "values": [
+              0.135,
+              0.03,
+              0.14,
+              0.02,
+              0.04
+            ]
+          },
+          "q08": {
+            "mean": 0.177,
+            "std": 0.1559,
+            "mae_pp": 17.0,
+            "market": 0.345,
+            "topic": "geopolitics",
+            "values": [
+              0.345,
+              0.07,
+              0.35,
+              0.05,
+              0.07
+            ]
+          },
+          "q09": {
+            "mean": 0.149,
+            "std": 0.1813,
+            "mae_pp": 19.8,
+            "market": 0.345,
+            "topic": "geopolitics",
+            "values": [
+              0.345,
+              0.02,
+              0.35,
+              0.01,
+              0.02
+            ]
+          },
+          "q10": {
+            "mean": 0.425,
+            "std": 0.2396,
+            "mae_pp": 26.2,
+            "market": 0.685,
+            "topic": "geopolitics",
+            "values": [
+              0.685,
+              0.25,
+              0.69,
+              0.25,
+              0.25
+            ]
+          },
+          "q11": {
+            "mean": 0.0268,
+            "std": 0.0064,
+            "mae_pp": 0.7,
+            "market": 0.034,
+            "topic": "economics",
+            "values": [
+              0.034,
+              0.02,
+              0.03,
+              0.02,
+              0.03
+            ]
+          },
+          "q12": {
+            "mean": 0.117,
+            "std": 0.0504,
+            "mae_pp": 5.0,
+            "market": 0.165,
+            "topic": "economics",
+            "values": [
+              0.165,
+              0.05,
+              0.17,
+              0.1,
+              0.1
+            ]
+          },
+          "q13": {
+            "mean": 0.321,
+            "std": 0.2342,
+            "mae_pp": 25.6,
+            "market": 0.575,
+            "topic": "economics",
+            "values": [
+              0.575,
+              0.15,
+              0.58,
+              0.15,
+              0.15
+            ]
+          },
+          "q14": {
+            "mean": 0.5172,
+            "std": 0.3298,
+            "mae_pp": 36.0,
+            "market": 0.876,
+            "topic": "economics",
+            "values": [
+              0.876,
+              0.25,
+              0.88,
+              0.3,
+              0.28
+            ]
+          },
+          "q15": {
+            "mean": 0.611,
+            "std": 0.2889,
+            "mae_pp": 31.6,
+            "market": 0.925,
+            "topic": "economics",
+            "values": [
+              0.925,
+              0.4,
+              0.93,
+              0.4,
+              0.4
+            ]
+          },
+          "q16": {
+            "mean": 0.171,
+            "std": 0.1225,
+            "mae_pp": 13.6,
+            "market": 0.035,
+            "topic": "crypto",
+            "values": [
+              0.035,
+              0.28,
+              0.04,
+              0.25,
+              0.25
+            ]
+          },
+          "q17": {
+            "mean": 0.197,
+            "std": 0.095,
+            "mae_pp": 8.2,
+            "market": 0.115,
+            "topic": "crypto",
+            "values": [
+              0.115,
+              0.15,
+              0.12,
+              0.3,
+              0.3
+            ]
+          },
+          "q18": {
+            "mean": 0.367,
+            "std": 0.1468,
+            "mae_pp": 15.2,
+            "market": 0.215,
+            "topic": "crypto",
+            "values": [
+              0.215,
+              0.55,
+              0.22,
+              0.4,
+              0.45
+            ]
+          },
+          "q19": {
+            "mean": 0.613,
+            "std": 0.0795,
+            "mae_pp": 5.8,
+            "market": 0.555,
+            "topic": "crypto",
+            "values": [
+              0.555,
+              0.75,
+              0.56,
+              0.6,
+              0.6
+            ]
+          },
+          "q20": {
+            "mean": 0.636,
+            "std": 0.1301,
+            "mae_pp": 10.4,
+            "market": 0.74,
+            "topic": "crypto",
+            "values": [
+              0.74,
+              0.45,
+              0.74,
+              0.7,
+              0.55
+            ]
+          },
+          "q21": {
+            "mean": 0.0303,
+            "std": 0.0142,
+            "mae_pp": 0.9,
+            "market": 0.0315,
+            "topic": "sports",
+            "values": [
+              0.032,
+              0.01,
+              0.03,
+              0.05,
+              0.03
+            ]
+          },
+          "q22": {
+            "mean": 0.116,
+            "std": 0.0477,
+            "mae_pp": 3.4,
+            "market": 0.15,
+            "topic": "sports",
+            "values": [
+              0.15,
+              0.05,
+              0.15,
+              0.15,
+              0.08
+            ]
+          },
+          "q23": {
+            "mean": 0.193,
+            "std": 0.1779,
+            "mae_pp": 19.4,
+            "market": 0.385,
+            "topic": "sports",
+            "values": [
+              0.385,
+              0.06,
+              0.39,
+              0.08,
+              0.05
+            ]
+          },
+          "q24": {
+            "mean": 0.347,
+            "std": 0.147,
+            "mae_pp": 16.0,
+            "market": 0.505,
+            "topic": "sports",
+            "values": [
+              0.505,
+              0.22,
+              0.51,
+              0.25,
+              0.25
+            ]
+          },
+          "q25": {
+            "mean": 0.461,
+            "std": 0.3987,
+            "mae_pp": 43.6,
+            "market": 0.895,
+            "topic": "sports",
+            "values": [
+              0.895,
+              0.18,
+              0.9,
+              0.15,
+              0.18
+            ]
+          },
+          "q26": {
+            "mean": 0.421,
+            "std": 0.3768,
+            "mae_pp": 39.6,
+            "market": 0.025,
+            "topic": "science_tech",
+            "values": [
+              0.025,
+              0.5,
+              0.03,
+              0.8,
+              0.75
+            ]
+          },
+          "q27": {
+            "mean": 0.079,
+            "std": 0.09,
+            "mae_pp": 9.8,
+            "market": 0.175,
+            "topic": "science_tech",
+            "values": [
+              0.175,
+              0.02,
+              0.18,
+              0.01,
+              0.01
+            ]
+          },
+          "q28": {
+            "mean": 0.311,
+            "std": 0.0368,
+            "mae_pp": 3.6,
+            "market": 0.275,
+            "topic": "science_tech",
+            "values": [
+              0.275,
+              0.35,
+              0.28,
+              0.3,
+              0.35
+            ]
+          },
+          "q29": {
+            "mean": 0.357,
+            "std": 0.0589,
+            "mae_pp": 6.0,
+            "market": 0.415,
+            "topic": "science_tech",
+            "values": [
+              0.415,
+              0.35,
+              0.42,
+              0.3,
+              0.3
+            ]
+          },
+          "q30": {
+            "mean": 0.578,
+            "std": 0.1491,
+            "mae_pp": 14.2,
+            "market": 0.72,
+            "topic": "science_tech",
+            "values": [
+              0.72,
+              0.6,
+              0.72,
+              0.4,
+              0.45
+            ]
+          },
+          "q31": {
+            "mean": 0.072,
+            "std": 0.0572,
+            "mae_pp": 6.2,
+            "market": 0.01,
+            "topic": "weather",
+            "values": [
+              0.01,
+              0.12,
+              0.01,
+              0.1,
+              0.12
+            ]
+          },
+          "q32": {
+            "mean": 0.161,
+            "std": 0.0152,
+            "mae_pp": 1.6,
+            "market": 0.175,
+            "topic": "weather",
+            "values": [
+              0.175,
+              0.15,
+              0.18,
+              0.15,
+              0.15
+            ]
+          },
+          "q33": {
+            "mean": 0.338,
+            "std": 0.0356,
+            "mae_pp": 3.2,
+            "market": 0.37,
+            "topic": "weather",
+            "values": [
+              0.37,
+              0.3,
+              0.37,
+              0.3,
+              0.35
+            ]
+          },
+          "q34": {
+            "mean": 0.352,
+            "std": 0.3001,
+            "mae_pp": 32.8,
+            "market": 0.68,
+            "topic": "weather",
+            "values": [
+              0.68,
+              0.15,
+              0.68,
+              0.15,
+              0.1
+            ]
+          },
+          "q35": {
+            "mean": 0.528,
+            "std": 0.2673,
+            "mae_pp": 29.2,
+            "market": 0.82,
+            "topic": "weather",
+            "values": [
+              0.82,
+              0.35,
+              0.82,
+              0.3,
+              0.35
+            ]
+          }
+        },
+        "per_topic_mae": {
+          "politics": 6.6,
+          "geopolitics": 14.2,
+          "economics": 19.8,
+          "crypto": 10.6,
+          "sports": 16.7,
+          "science_tech": 14.6,
+          "weather": 14.6
+        }
+      }
+    }
+  },
+  "questions": {},
+  "topics": {}
+}

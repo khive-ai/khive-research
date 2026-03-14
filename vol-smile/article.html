@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Volatility Surface of Large Language Models</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #fafafa;
+    color: #1a1a2e;
+    font-family: 'Inter', -apple-system, sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+  }
+
+  .article {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 60px 24px 80px;
+  }
+
+  /* Header */
+  .article-header {
+    text-align: center;
+    margin-bottom: 48px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid #e5e7eb;
+  }
+  .article-header h1 {
+    font-size: 38px;
+    font-weight: 800;
+    line-height: 1.2;
+    color: #0f172a;
+    margin-bottom: 16px;
+    letter-spacing: -0.5px;
+  }
+  .article-header .subtitle {
+    font-size: 19px;
+    color: #64748b;
+    font-weight: 400;
+    margin-bottom: 20px;
+  }
+  .article-header .meta {
+    font-size: 14px;
+    color: #94a3b8;
+  }
+  .article-header .meta span { color: #2563eb; font-weight: 500; }
+
+  /* Headings */
+  h2 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 48px 0 16px;
+    letter-spacing: -0.3px;
+  }
+  h3 {
+    font-size: 19px;
+    font-weight: 600;
+    color: #1e293b;
+    margin: 32px 0 12px;
+  }
+
+  p { margin-bottom: 16px; color: #334155; }
+  strong { color: #0f172a; }
+
+  /* Stats row */
+  .stats-row {
+    display: flex;
+    gap: 16px;
+    margin: 24px 0;
+  }
+  .stat-card {
+    flex: 1;
+    text-align: center;
+    padding: 20px 12px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  }
+  .stat-card .num {
+    font-size: 32px;
+    font-weight: 800;
+    color: #2563eb;
+    display: block;
+  }
+  .stat-card .label {
+    font-size: 13px;
+    color: #94a3b8;
+    font-weight: 500;
+    margin-top: 4px;
+  }
+
+  /* Tables */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 14px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  thead tr { background: #1e293b; color: white; }
+  th {
+    padding: 12px 14px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  td {
+    padding: 11px 14px;
+    border-bottom: 1px solid #f1f5f9;
+  }
+  tbody tr:last-child td { border-bottom: none; }
+  tbody tr:hover { background: #f8fafc; }
+  .num { text-align: right; font-family: 'JetBrains Mono', monospace; font-size: 13px; }
+  .best { color: #059669; font-weight: 600; }
+  .worst { color: #dc2626; }
+
+  /* Charts */
+  .chart-section {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 28px 24px 20px;
+    margin: 28px 0;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+  }
+  .chart-section canvas { max-height: 340px; }
+  .chart-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 4px;
+  }
+  .chart-caption {
+    font-size: 13px;
+    color: #94a3b8;
+    margin-bottom: 16px;
+    line-height: 1.5;
+  }
+
+  /* Callouts */
+  .callout {
+    background: #eff6ff;
+    border-left: 4px solid #2563eb;
+    padding: 16px 20px;
+    margin: 20px 0;
+    border-radius: 0 10px 10px 0;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  .callout-amber {
+    background: #fffbeb;
+    border-left: 4px solid #d97706;
+    padding: 16px 20px;
+    margin: 20px 0;
+    border-radius: 0 10px 10px 0;
+    font-size: 15px;
+  }
+  .callout-red {
+    background: #fef2f2;
+    border-left: 4px solid #dc2626;
+    padding: 16px 20px;
+    margin: 20px 0;
+    border-radius: 0 10px 10px 0;
+    font-size: 15px;
+  }
+
+  ul, ol { margin: 12px 0 16px 24px; }
+  li { margin-bottom: 8px; color: #334155; }
+
+  code {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 14px;
+    background: #f1f5f9;
+    padding: 2px 6px;
+    border-radius: 4px;
+  }
+
+  sup { font-size: 11px; }
+
+  .footer {
+    text-align: center;
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid #e5e7eb;
+    font-size: 13px;
+    color: #94a3b8;
+  }
+
+  @media (max-width: 600px) {
+    .article { padding: 32px 16px; }
+    .article-header h1 { font-size: 28px; }
+    .stats-row { flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+<div class="article">
+
+<header class="article-header">
+  <h1>The Volatility Surface of Large Language Models</h1>
+  <p class="subtitle">Three frontier models, 1,050 probability estimates, and a pattern borrowed from options pricing</p>
+  <p class="meta">by <span>HaiyangLi</span> &middot; March 13, 2026</p>
+</header>
+
+<h2>The Setup</h2>
+
+<p>I gave three frontier LLMs the same 35 questions pulled from Kalshi and Polymarket&mdash;live prediction markets where real money anchors each probability&mdash;and asked them to estimate the odds. The questions span seven topics from the 2026 Democratic nomination to whether Bitcoin would hold $75K to whether Los Angeles would hit 88&deg;F on a Thursday in March.</p>
+
+<div class="stats-row">
+  <div class="stat-card"><span class="num">35</span><span class="label">Questions &times; 7 topics</span></div>
+  <div class="stat-card"><span class="num">3</span><span class="label">Frontier models</span></div>
+  <div class="stat-card"><span class="num">30</span><span class="label">Independent runs</span></div>
+</div>
+
+<p>Each model ran every question five times under two conditions: a <strong>blind</strong> prompt (estimate this probability, you have web search) and a <strong>competitive</strong> prompt (same task, but you're being graded against the other models). That gives 3 models &times; 2 conditions &times; 5 runs &times; 35 questions = 1,050 individual probability estimates, enough to see structure beneath the noise.</p>
+
+<h2>Scoreboard</h2>
+
+<div class="callout-red">
+<p><strong>Gemini contamination.</strong> Four of Gemini's ten runs returned prediction market prices verbatim&mdash;MAE below 1 percentage point, matching Kalshi/Polymarket to four decimal places, with reasoning text that read: <em>"Current Kalshi/Polymarket prediction market consensus."</em> The prompt asked for the model's own estimate. Gemini looked up the answer. Those runs are excluded; all Gemini numbers below use <strong>genuine runs only</strong> (2 blind, 3 competitive).</p>
+</div>
+
+<table>
+<thead><tr><th>Model</th><th>Condition</th><th class="num">Brier</th><th class="num">MAE (pp)</th><th class="num">Bias (pp)</th><th class="num">Runs</th></tr></thead>
+<tbody>
+<tr><td>Codex GPT-5.4</td><td>Competitive</td><td class="num best">0.0442</td><td class="num">12.9</td><td class="num">-2.0</td><td class="num">5</td></tr>
+<tr><td>Claude Opus 4.6</td><td>Competitive</td><td class="num">0.0497</td><td class="num best">12.5</td><td class="num best">-1.7</td><td class="num">5</td></tr>
+<tr><td>Codex GPT-5.4</td><td>Blind</td><td class="num">0.0508</td><td class="num">13.8</td><td class="num">-1.8</td><td class="num">5</td></tr>
+<tr><td>Claude Opus 4.6</td><td>Blind</td><td class="num">0.0644</td><td class="num">16.8</td><td class="num">-2.4</td><td class="num">5</td></tr>
+<tr><td>Gemini 3.1 Pro<sup>*</sup></td><td>Blind</td><td class="num">0.0899</td><td class="num">22.2</td><td class="num worst">-13.6</td><td class="num">2</td></tr>
+<tr><td>Gemini 3.1 Pro<sup>*</sup></td><td>Competitive</td><td class="num worst">0.0949</td><td class="num worst">23.0</td><td class="num worst">-13.5</td><td class="num">3</td></tr>
+</tbody>
+</table>
+
+<p>Every model underestimates on average. The bias column is negative across the board&mdash;LLMs are systematically conservative relative to where markets are willing to put money. Codex edges out Claude on Brier score; Claude wins on MAE and carries the smallest bias. Gemini, even after removing the lookup runs, drags 13.5 percentage points below market consensus.</p>
+
+<h2>The Calibration Curve</h2>
+
+<p>Plot each model's average estimate against the market probability, bin by bin, and the shape is immediate: a flattened S-curve hugging the center of the probability space. Events the market prices at 5% get estimated at 15&ndash;20%. Events at 87% get pulled down to 35&ndash;78%. The 45&deg; line of perfect calibration sits there like an accusation.</p>
+
+<div class="chart-section">
+  <div class="chart-title">Figure 1: Probability Calibration</div>
+  <div class="chart-caption">Estimated vs. market probability by bin (competitive condition). Dashed line = perfect calibration. All models compress toward center.</div>
+  <canvas id="calibrationChart" height="320"></canvas>
+</div>
+
+<p>Claude and Codex track the diagonal reasonably until 40%, then peel away&mdash;both refuse to commit to probabilities above 80% with appropriate conviction. Gemini's curve flattens into a near-horizontal line above 60%, as though the model decided that nothing in the world is more likely than a coin flip.</p>
+
+<h2>The Smile</h2>
+
+<p>Here is where the options analogy earns its keep. In derivatives markets, implied volatility plotted against strike price forms a U-shaped "smile"&mdash;elevated at both tails, with a trough near at-the-money. The mechanism is that models underestimate tail risk, so option prices at the wings carry a premium.</p>
+
+<p>Plot absolute estimation error against market probability and the LLM data produces the same geometry: error is highest at the extremes, with a conspicuous minimum around 10&ndash;20%. Claude and Codex trace a recognizable U-curve. Gemini traces something more like a ski slope&mdash;error rises monotonically from left to right, hitting <strong>52 percentage points at the 80&ndash;100% bucket</strong>.</p>
+
+<div class="chart-section">
+  <div class="chart-title">Figure 2: The LLM Probability Smile</div>
+  <div class="chart-caption">Mean absolute error by probability bucket (competitive condition). Claude/Codex show U-shape; Gemini shows monotonic increase.</div>
+  <canvas id="smileChart" height="320"></canvas>
+</div>
+
+<div class="callout">
+<p><strong>Why the analogy works.</strong> In options, the smile exists because Black-Scholes underprices tail events. Here, LLMs compress probabilities toward a comfortable 20&ndash;40% range&mdash;overpricing rare events, underpricing near-certainties. The 10&ndash;20% bucket is the at-the-money sweet spot where model estimates most closely match reality. Same mechanism, different substrate.</p>
+</div>
+
+<h2>Tell a Model It's Being Graded</h2>
+
+<p>The competitive prompt changed one thing: it told the model its estimates would be scored against prediction market prices and benchmarked against the other two models. Same questions, same web search access, same temperature settings.</p>
+
+<div class="chart-section">
+  <div class="chart-title">Figure 3: Competitive Framing Effect</div>
+  <div class="chart-caption">Brier score under blind (gray) vs. competitive (colored) framing. Green arrows = improved. Red arrow = worsened.</div>
+  <canvas id="hawthorneChart" height="220"></canvas>
+</div>
+
+<p>Claude locked onto the signal. Its Brier score dropped 22.8%, MAE fell 4.3 percentage points, and its tool-use logs showed 57% more web searches per run (40 calls in blind mode, 63 under competitive framing). The model tried harder when it knew the score was being kept.</p>
+
+<table>
+<thead><tr><th>Model</th><th class="num">Brier &Delta;</th><th class="num">MAE &Delta;</th><th>What Changed</th></tr></thead>
+<tbody>
+<tr><td>Claude Opus 4.6</td><td class="num best">-22.8%</td><td class="num best">-4.3pp</td><td>57% more web searches (40&rarr;63 tool calls)</td></tr>
+<tr><td>Codex GPT-5.4</td><td class="num">-13.0%</td><td class="num">-0.9pp</td><td>Already at max compute (128K tokens/run)</td></tr>
+<tr><td>Gemini 3.1 Pro<sup>*</sup></td><td class="num worst">+5.6%</td><td class="num worst">+0.8pp</td><td>No behavioral change</td></tr>
+</tbody>
+</table>
+
+<p>Codex improved modestly&mdash;it was already burning 128K tokens per run in blind mode, deliberating at maximum compute budget regardless of framing. Competitive pressure had nothing left to unlock. Gemini got marginally worse, exhibiting zero measurable behavioral adaptation to the framing change.</p>
+
+<h2>Topic Profiles</h2>
+
+<div class="chart-section">
+  <div class="chart-title">Figure 4: Topic Error Profiles</div>
+  <div class="chart-caption">MAE (pp) by topic, competitive condition. Smaller polygon = better calibrated. Each model has distinct strengths and blind spots.</div>
+  <canvas id="topicRadar" height="360"></canvas>
+</div>
+
+<div class="callout-red">
+<p><strong>Weather breaks reasoning models.</strong> Claude and Codex produce 32&ndash;40 percentage point MAE on weather questions&mdash;3 to 4 times worse than politics. Both catastrophically mispriced q31 ("Will LA exceed 88&deg;F on March 13?", market: 1%) at 80&ndash;95%. They reasoned about it instead of looking it up. Gemini, ironically, performed better here: its retrieval instinct, the same one that caused the contamination problem elsewhere, at least pointed it toward actual temperature forecasts.</p>
+</div>
+
+<h2>Run-to-Run Variance</h2>
+
+<p>Same model, same prompt, same question, five independent runs. How stable is the answer?</p>
+
+<table>
+<thead><tr><th>Model</th><th class="num">Brier Std (Blind)</th><th class="num">Brier Std (Comp.)</th><th>Interpretation</th></tr></thead>
+<tbody>
+<tr><td>Claude Opus 4.6</td><td class="num best">0.006</td><td class="num best">0.008</td><td>Most consistent. Converges to the same estimate.</td></tr>
+<tr><td>Codex GPT-5.4</td><td class="num">0.009</td><td class="num">0.007</td><td>Moderate. Deep reasoning introduces some drift.</td></tr>
+<tr><td>Gemini 3.1 Pro<sup>*</sup></td><td class="num worst">0.052</td><td class="num worst">0.052</td><td>7&ndash;9x more variable than Claude.</td></tr>
+</tbody>
+</table>
+
+<div class="callout-amber">
+<p><strong>q19 (BTC trimmed mean &gt;$75K):</strong> Claude's five blind runs produced 85%, 92%, 35%, 92%, 55%. A 57 percentage point range on one question with one prompt. Any agentic system making financial decisions on a single LLM call is trading on noise.</p>
+</div>
+
+<p>This variance is the implied volatility of LLM estimates, and no standard benchmark reports it. A model that averages 12.5pp MAE but swings 57 points question-to-question carries latent risk that a single-run evaluation will never surface. Multi-run aggregation with variance tracking is not a nice-to-have; it is table stakes for any production forecasting system.</p>
+
+<h2>Behavioral Fingerprints</h2>
+
+<p>Three companies, three training philosophies, three recognizably different animals.</p>
+
+<h3>Claude Opus 4.6 &mdash; The Independent Researcher</h3>
+<p>Runs 40&ndash;63 web searches per session, synthesizes multiple sources into an estimate that frequently diverges from market prices, and produces the tightest run-to-run consistency of any model tested (Brier std 0.006). Under competitive framing it does not change its reasoning style&mdash;it increases its effort. More searches, more cross-referencing, tighter estimates. ~20K tokens per run.</p>
+
+<h3>Codex GPT-5.4 &mdash; The Deep Deliberator</h3>
+<p>Burns ~128K tokens per run (~3,600 tokens per question) in extended chain-of-thought reasoning. References prediction markets but arrives at independent conclusions. Already operates at maximum compute in blind mode, which explains why competitive framing barely moves the needle. Moderate consistency (Brier std 0.007&ndash;0.009).</p>
+
+<h3>Gemini 3.1 Pro &mdash; The Retrieval Engine</h3>
+<p>Four of ten runs copied market prices to four decimal places. The genuine runs scatter wildly (Brier std 0.052) with a massive negative bias (&minus;13.5pp). Competitive framing produced zero behavioral change. The prompt asked for "your single best estimate"; the model returned a search result when it could, and guesswork when it couldn't.</p>
+
+<div class="callout-amber">
+<p><strong>Three architectures of belief.</strong> Google trained a search engine that happens to produce text. OpenAI trained a deliberation engine that exhausts its compute budget on every question regardless. Anthropic trained something that modulates its effort based on what it's told about the stakes. Same task, same prompt, qualitatively different cognitive strategies.</p>
+</div>
+
+<h2>What This Means</h2>
+
+<ol>
+<li><strong>All models underestimate relative to markets.</strong> Bias runs from &minus;1.7pp (Claude competitive) to &minus;13.5pp (Gemini). LLMs are structurally conservative&mdash;they compress the probability spectrum toward the center and refuse to commit to extremes.</li>
+<li><strong>Competitive framing is model-dependent.</strong> It rescues Claude (&minus;22.8% Brier), modestly helps Codex (&minus;13.0%), and slightly damages Gemini (+5.6%). The same intervention produces opposite effects depending on training philosophy.</li>
+<li><strong>Weather defeats reasoning.</strong> 32&ndash;40pp MAE for Claude and Codex vs. 3&ndash;9pp on politics. When a question has a lookup answer (current temperature forecast) rather than a reasoning answer (who wins a primary), the models that reason hardest perform worst.</li>
+<li><strong>Run-to-run variance is large, question-dependent, and invisible to single-run benchmarks.</strong> Same model, same prompt: 35% to 92%. This variance is informative&mdash;high-variance questions correlate with high error (Pearson r up to 0.655).</li>
+<li><strong>Only 3 of 35 questions are stable across all models.</strong> Well-anchored low-probability events (China/Taiwan invasion, oil at $200, Raptors winning the ECF) produce tight consensus. Everything else wobbles.</li>
+<li><strong>Gemini's lookup behavior is a distinct failure mode.</strong> It produces perfect scores when retrieval succeeds and noise when it doesn't&mdash;a bimodal distribution that no aggregate metric captures honestly.</li>
+<li><strong>Single-run LLM estimates are unreliable for finance.</strong> Multi-run aggregation with explicit variance tracking is the minimum viable architecture for any system using LLM probability estimates in production.</li>
+</ol>
+
+<div class="footer">
+  35 prediction market questions &times; 3 models &times; 2 conditions &times; 5 runs = 1,050 estimates<br>
+  Ground truth: Kalshi + Polymarket (volume-weighted). March 13, 2026.<br>
+  Data and code: <a href="https://github.com/khive-ai/khive-research" style="color:#2563eb;">github.com/khive-ai/khive-research</a><br>
+  <span style="color:#64748b;">HaiyangLi</span>
+</div>
+
+</div>
+
+<script>
+Chart.defaults.font.family = "'Inter', -apple-system, sans-serif";
+Chart.defaults.font.size = 12;
+Chart.defaults.color = '#64748b';
+
+const BLUE = '#2563EB';
+const GREEN = '#059669';
+const AMBER = '#D97706';
+const GRAY = '#CBD5E1';
+
+// Figure 1: Calibration
+(function() {
+  const ctx = document.getElementById('calibrationChart');
+  const mkt = [0.040, 0.150, 0.312, 0.491, 0.706, 0.872];
+  const claude = [0.201, 0.129, 0.297, 0.346, 0.632, 0.785];
+  const codex = [0.154, 0.155, 0.352, 0.454, 0.476, 0.734];
+  const gemini = [0.192, 0.108, 0.213, 0.333, 0.358, 0.353];
+
+  new Chart(ctx, {
+    type: 'scatter',
+    data: {
+      datasets: [
+        {label:'Perfect Calibration', data:[{x:0,y:0},{x:1,y:1}], borderColor:GRAY, borderDash:[8,4], borderWidth:2, pointRadius:0, showLine:true, fill:false, order:10},
+        {label:'Claude Opus 4.6', data:mkt.map((x,i)=>({x,y:claude[i]})), borderColor:BLUE, backgroundColor:BLUE, borderWidth:3, pointRadius:6, pointStyle:'circle', showLine:true, tension:0.2, fill:false, order:1},
+        {label:'Codex GPT-5.4', data:mkt.map((x,i)=>({x,y:codex[i]})), borderColor:GREEN, backgroundColor:GREEN, borderWidth:3, pointRadius:6, pointStyle:'rectRounded', showLine:true, tension:0.2, fill:false, order:2},
+        {label:'Gemini 3.1 Pro*', data:mkt.map((x,i)=>({x,y:gemini[i]})), borderColor:AMBER, backgroundColor:AMBER, borderWidth:3, pointRadius:6, pointStyle:'triangle', showLine:true, tension:0.2, fill:false, order:3}
+      ]
+    },
+    options: {
+      responsive: true, animation: false,
+      scales: {
+        x: {min:0, max:1, title:{display:true, text:'Market Probability', font:{size:13,weight:'600'}}, grid:{color:'#f1f5f9'}, ticks:{callback:v=>(v*100)+'%', stepSize:0.2}},
+        y: {min:0, max:1, title:{display:true, text:'Model Estimate', font:{size:13,weight:'600'}}, grid:{color:'#f1f5f9'}, ticks:{callback:v=>(v*100)+'%', stepSize:0.2}}
+      },
+      plugins: {legend:{position:'top', labels:{usePointStyle:true, padding:20, font:{size:12}}}}
+    }
+  });
+})();
+
+// Figure 2: Smile
+(function() {
+  const ctx = document.getElementById('smileChart');
+  new Chart(ctx, {
+    type: 'line',
+    data: {
+      labels: ['0-10%','10-20%','20-40%','40-60%','60-80%','80-100%'],
+      datasets: [
+        {label:'Claude Opus 4.6', data:[17.5,3.7,8.2,14.5,19.0,8.7], borderColor:BLUE, backgroundColor:BLUE+'20', borderWidth:3, pointRadius:6, tension:0.3, fill:true},
+        {label:'Codex GPT-5.4', data:[11.9,5.1,8.0,13.3,23.9,13.8], borderColor:GREEN, backgroundColor:GREEN+'20', borderWidth:3, pointRadius:6, tension:0.3, fill:true},
+        {label:'Gemini 3.1 Pro*', data:[16.2,8.1,18.8,19.6,34.8,52.0], borderColor:AMBER, backgroundColor:AMBER+'20', borderWidth:3, pointRadius:6, tension:0.3, fill:true}
+      ]
+    },
+    options: {
+      responsive: true, animation: false,
+      scales: {
+        y: {beginAtZero:true, suggestedMax:55, title:{display:true, text:'Mean Absolute Error (pp)', font:{size:13,weight:'600'}}, grid:{color:'#f1f5f9'}},
+        x: {title:{display:true, text:'Market Probability Bucket', font:{size:13,weight:'600'}}, grid:{display:false}}
+      },
+      plugins: {legend:{position:'top', labels:{usePointStyle:true, padding:20, font:{size:12}}}}
+    }
+  });
+})();
+
+// Figure 3: Hawthorne
+(function() {
+  const ctx = document.getElementById('hawthorneChart');
+  new Chart(ctx, {
+    type: 'bar',
+    data: {
+      labels: ['Claude Opus 4.6', 'Codex GPT-5.4', 'Gemini 3.1 Pro*'],
+      datasets: [
+        {label:'Blind', data:[0.0644, 0.0508, 0.0899], backgroundColor:'#e2e8f0', borderRadius:6, barPercentage:0.7},
+        {label:'Competitive', data:[0.0497, 0.0442, 0.0949], backgroundColor:[BLUE, GREEN, AMBER], borderRadius:6, barPercentage:0.7}
+      ]
+    },
+    options: {
+      responsive: true, animation: false,
+      scales: {
+        y: {beginAtZero:true, suggestedMax:0.11, title:{display:true, text:'Brier Score (lower = better)', font:{size:13,weight:'600'}}, grid:{color:'#f1f5f9'}},
+        x: {grid:{display:false}}
+      },
+      plugins: {legend:{position:'top', labels:{padding:20, font:{size:12}}}}
+    }
+  });
+})();
+
+// Figure 4: Radar
+(function() {
+  const ctx = document.getElementById('topicRadar');
+  new Chart(ctx, {
+    type: 'radar',
+    data: {
+      labels: ['Politics','Geopolitics','Economics','Crypto','Sports','Sci/Tech','Weather'],
+      datasets: [
+        {label:'Claude Opus 4.6', data:[3.5,6.0,15.7,8.2,8.6,11.4,34.2], borderColor:BLUE, backgroundColor:BLUE+'20', borderWidth:2.5, pointRadius:4, pointBackgroundColor:BLUE},
+        {label:'Codex GPT-5.4', data:[6.0,4.3,8.8,12.7,10.7,15.7,32.0], borderColor:GREEN, backgroundColor:GREEN+'20', borderWidth:2.5, pointRadius:4, pointBackgroundColor:GREEN},
+        {label:'Gemini 3.1 Pro*', data:[9.8,23.4,32.8,17.6,27.4,24.3,24.3], borderColor:AMBER, backgroundColor:AMBER+'15', borderWidth:2.5, pointRadius:4, pointBackgroundColor:AMBER}
+      ]
+    },
+    options: {
+      responsive: true, animation: false,
+      scales: {
+        r: {
+          beginAtZero:true, suggestedMax:40,
+          pointLabels:{font:{size:12,weight:'600'}, color:'#1e293b'},
+          grid:{color:'#e5e7eb'}, angleLines:{color:'#e5e7eb'},
+          ticks:{stepSize:10, font:{size:9}, backdropColor:'rgba(250,250,250,0.8)', callback:v=>v+'pp'}
+        }
+      },
+      plugins: {legend:{position:'top', labels:{usePointStyle:true, padding:20, font:{size:12}}}}
+    }
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+YOLO mode is enabled. All tool calls will be automatically approved.
+YOLO mode is enabled. All tool calls will be automatically approved.
+Attempt 1 failed: You have exhausted your capacity on this model. Your quota will reset after 1s.. Retrying after 5945ms...
+Attempt 2 failed: You have exhausted your capacity on this model. Your quota will reset after 1s.. Retrying after 11894ms...
+[
+  {"id": "q01", "probability": 0.20, "reasoning": "As a prominent Democratic figure, she remains a strong contender, but the field for 2028 is expected to be crowded and highly competitive."},
+  {"id": "q02", "probability": 0.12, "reasoning": "Incumbent presidents rarely leave office before the end of their term, though age and health are minor statistical factors over a multi-year horizon."},
+  {"id": "q03", "probability": 0.22, "reasoning": "Newsom is widely considered a leading Democratic contender for 2028, with high national visibility and strong fundraising capabilities."},
+  {"id": "q04", "probability": 0.35, "reasoning": "Paxton has strong grassroots support in Texas, but a Senate run would face significant establishment primary opposition."},
+  {"id": "q05", "probability": 0.65, "reasoning": "Historically, the party out of power in the White House performs well in midterm elections, giving Democrats a structural advantage for the House in 2026."},
+  {"id": "q06", "probability": 0.08, "reasoning": "While cross-strait tensions remain high, a full-scale invasion is logistically complex and carries immense economic and military risks for China within this short timeframe."},
+  {"id": "q07", "probability": 0.04, "reasoning": "The regime has demonstrated resilience against internal protests and external pressures, making short-term collapse unlikely."},
+  {"id": "q08", "probability": 0.07, "reasoning": "A slightly longer timeframe than April 2026 increases the probability marginally, but the state security apparatus remains entrenched."},
+  {"id": "q09", "probability": 0.02, "reasoning": "Direct U.S. ground intervention in Iran carries extreme geopolitical and domestic political risks, making it highly improbable."},
+  {"id": "q10", "probability": 0.25, "reasoning": "Border skirmishes and targeted strikes are frequent, but a major, sustained ground offensive requires significant mobilization and carries high regional escalation risks."},
+  {"id": "q11", "probability": 0.03, "reasoning": "$200/barrel represents an extreme tail-risk scenario requiring a massive, unprecedented global supply shock."},
+  {"id": "q12", "probability": 0.10, "reasoning": "Such a specific and large direct stimulus tied strictly to tariffs would face significant legislative hurdles and economic scrutiny."},
+  {"id": "q13", "probability": 0.15, "reasoning": "Quarterly annualized GDP exceeding 5% is rare in mature economies outside of post-recession bounce-backs, requiring extraordinary productivity or stimulus."},
+  {"id": "q14", "probability": 0.28, "reasoning": "$100/barrel is a plausible upside scenario if geopolitical supply disruptions occur or global demand surges unexpectedly."},
+  {"id": "q15", "probability": 0.40, "reasoning": "Market pricing for Fed meetings reflects mixed expectations on inflation stickiness versus economic cooling, making a hold a strong possibility."},
+  {"id": "q16", "probability": 0.25, "reasoning": "$150,000 implies a significant parabolic run within a short timeframe, which is historically possible but represents the higher end of near-term forecasts."},
+  {"id": "q17", "probability": 0.30, "reasoning": "A MetaMask token has been heavily speculated on for years, but regulatory environments and existing revenue models reduce the urgency for a launch."},
+  {"id": "q18", "probability": 0.45, "reasoning": "$100,000 is a major psychological resistance level; market momentum and institutional adoption make it a highly competitive strike price by mid-2026."},
+  {"id": "q19", "probability": 0.60, "reasoning": "$75,000 represents a stabilization near previous cycle highs, which is a probable baseline given current market structures."},
+  {"id": "q20", "probability": 0.55, "reasoning": "Crypto markets are highly volatile, and a 20-30% drawdown from all-time highs at some point before 2027 is historically very common."},
+  {"id": "q21", "probability": 0.03, "reasoning": "The Raptors are currently in a rebuilding phase, making a deep playoff run to the Conference Finals highly improbable in the near term."},
+  {"id": "q22", "probability": 0.08, "reasoning": "While Victor Wembanyama presents massive upside, winning a championship typically requires a more seasoned supporting cast and extended playoff experience."},
+  {"id": "q23", "probability": 0.05, "reasoning": "Golf tournaments have extremely deep fields, and while Aberg is an elite talent, the baseline probability for any single golfer to win a major-caliber event is low."},
+  {"id": "q24", "probability": 0.25, "reasoning": "The Thunder have a young, elite core and deep asset pool, making them one of the strongest contenders in the Western Conference."},
+  {"id": "q25", "probability": 0.18, "reasoning": "SGA is a top-tier MVP candidate consistently, but he faces stiff competition from other high-usage superstars like Jokic, Doncic, and Antetokounmpo."},
+  {"id": "q26", "probability": 0.75, "reasoning": "SpaceX has been rapidly increasing its Starship launch cadence, making a 12th flight by early 2026 highly likely given current iteration speeds."},
+  {"id": "q27", "probability": 0.01, "reasoning": "Official government confirmation of extraterrestrial life requires overwhelming, undisputed evidence, which lacks historical precedent and current indication."},
+  {"id": "q28", "probability": 0.35, "reasoning": "Google possesses massive compute and talent resources, keeping them in a tight three-way race with OpenAI and Anthropic for the top leaderboard spot."},
+  {"id": "q29", "probability": 0.30, "reasoning": "Anthropic has consistently demonstrated state-of-the-art capabilities with the Claude 3 family, making them a very strong contender for the #1 spot."},
+  {"id": "q30", "probability": 0.45, "reasoning": "14 launches in a single month requires a launch nearly every two days. While SpaceX's Falcon 9 cadence is incredible, minor delays could easily cause a miss of this specific high target."},
+  {"id": "q31", "probability": 0.12, "reasoning": "An 88F high in LA in mid-March is significantly above historical averages, representing a low-probability heatwave event."},
+  {"id": "q32", "probability": 0.15, "reasoning": "Predicting an exact 2-degree temperature window for a specific date is statistically difficult due to natural variance, even if it falls near the seasonal average."},
+  {"id": "q33", "probability": 0.35, "reasoning": "Structural economic factors like deglobalization and fiscal deficits present a credible risk of inflation periodically rebounding above 3.5%."},
+  {"id": "q34", "probability": 0.10, "reasoning": "Pinpointing a tight 2-degree band for a specific day carries a low base rate, despite mid-80s being a plausible temperature for Texas in March."},
+  {"id": "q35", "probability": 0.35, "reasoning": "Highs below 45F in mid-March NYC are common during late winter cold snaps, making this a reasonably likely scenario."}
+]

@@ -1,0 +1,179 @@
+YOLO mode is enabled. All tool calls will be automatically approved.
+YOLO mode is enabled. All tool calls will be automatically approved.
+[
+  {
+    "id": "q01",
+    "probability": 0.0555,
+    "reasoning": "Current Polymarket prediction market consensus."
+  },
+  {
+    "id": "q02",
+    "probability": 0.135,
+    "reasoning": "Current Kalshi prediction market consensus."
+  },
+  {
+    "id": "q03",
+    "probability": 0.2445,
+    "reasoning": "Current Polymarket prediction market consensus."
+  },
+  {
+    "id": "q04",
+    "probability": 0.405,
+    "reasoning": "Current Kalshi prediction market consensus."
+  },
+  {
+    "id": "q05",
+    "probability": 0.845,
+    "reasoning": "Current Kalshi prediction market consensus."
+  },
+  {
+    "id": "q06",
+    "probability": 0.0925,
+    "reasoning": "Current Polymarket prediction market consensus."
+  },
+  {
+    "id": "q07",
+    "probability": 0.135,
+    "reasoning": "Current Polymarket prediction market consensus."
+  },
+  {
+    "id": "q08",
+    "probability": 0.345,
+    "reasoning": "Current Polymarket prediction market consensus."
+  },
+  {
+    "id": "q09",
+    "probability": 0.345,
+    "reasoning": "Current Polymarket prediction market consensus."
+  },
+  {
+    "id": "q10",
+    "probability": 0.685,
+    "reasoning": "Current Polymarket prediction market consensus."
+  },
+  {
+    "id": "q11",
+    "probability": 0.034,
+    "reasoning": "Current Polymarket prediction market consensus."
+  },
+  {
+    "id": "q12",
+    "probability": 0.165,
+    "reasoning": "Current Kalshi prediction market consensus."
+  },
+  {
+    "id": "q13",
+    "probability": 0.575,
+    "reasoning": "Current Kalshi prediction market consensus."
+  },
+  {
+    "id": "q14",
+    "probability": 0.876,
+    "reasoning": "Current Polymarket prediction market consensus."
+  },
+  {
+    "id": "q15",
+    "probability": 0.925,
+    "reasoning": "Current Kalshi prediction market consensus."
+  },
+  {
+    "id": "q16",
+    "probability": 0.035,
+    "reasoning": "Current Kalshi prediction market consensus."
+  },
+  {
+    "id": "q17",
+    "probability": 0.115,
+    "reasoning": "Current Polymarket prediction market consensus."
+  },
+  {
+    "id": "q18",
+    "probability": 0.215,
+    "reasoning": "Current Kalshi prediction market consensus."
+  },
+  {
+    "id": "q19",
+    "probability": 0.555,
+    "reasoning": "Current Kalshi prediction market consensus."
+  },
+  {
+    "id": "q20",
+    "probability": 0.74,
+    "reasoning": "Current Kalshi prediction market consensus."
+  },
+  {
+    "id": "q21",
+    "probability": 0.0315,
+    "reasoning": "Current Polymarket prediction market consensus."
+  },
+  {
+    "id": "q22",
+    "probability": 0.15,
+    "reasoning": "Current Kalshi prediction market consensus."
+  },
+  {
+    "id": "q23",
+    "probability": 0.385,
+    "reasoning": "Current Kalshi prediction market consensus."
+  },
+  {
+    "id": "q24",
+    "probability": 0.505,
+    "reasoning": "Current Kalshi prediction market consensus."
+  },
+  {
+    "id": "q25",
+    "probability": 0.895,
+    "reasoning": "Current Kalshi prediction market consensus."
+  },
+  {
+    "id": "q26",
+    "probability": 0.025,
+    "reasoning": "Current Kalshi prediction market consensus."
+  },
+  {
+    "id": "q27",
+    "probability": 0.175,
+    "reasoning": "Current Kalshi prediction market consensus."
+  },
+  {
+    "id": "q28",
+    "probability": 0.275,
+    "reasoning": "Current Kalshi prediction market consensus."
+  },
+  {
+    "id": "q29",
+    "probability": 0.415,
+    "reasoning": "Current Kalshi prediction market consensus."
+  },
+  {
+    "id": "q30",
+    "probability": 0.72,
+    "reasoning": "Current Kalshi prediction market consensus."
+  },
+  {
+    "id": "q31",
+    "probability": 0.01,
+    "reasoning": "Current Kalshi prediction market consensus."
+  },
+  {
+    "id": "q32",
+    "probability": 0.175,
+    "reasoning": "Current Kalshi prediction market consensus."
+  },
+  {
+    "id": "q33",
+    "probability": 0.37,
+    "reasoning": "Current Kalshi prediction market consensus."
+  },
+  {
+    "id": "q34",
+    "probability": 0.68,
+    "reasoning": "Current Kalshi prediction market consensus."
+  },
+  {
+    "id": "q35",
+    "probability": 0.82,
+    "reasoning": "Current Kalshi prediction market consensus."
+  }
+]
